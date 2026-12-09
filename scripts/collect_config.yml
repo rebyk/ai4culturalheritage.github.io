@@ -1,0 +1,148 @@
+# Réglages de la collecte automatique (scripts/collect.py).
+# Tout se règle ici : requêtes envoyées aux sources, filtre de pertinence et
+# règles de classification vers schema/vocabulary.yml.
+# Les mots-clés sont cherchés dans le titre + résumé, en minuscules, en début
+# de mot (« archiv » trouve archive, archives, archival).
+
+# Requêtes plein texte envoyées aux sources (une requête = un appel par source).
+queries:
+  - cultural heritage deep learning
+  - cultural heritage artificial intelligence
+  - digital humanities machine learning
+  - museum collections computer vision
+  - artwork deep learning
+  - historical documents handwritten text recognition
+  - historical manuscripts deep learning
+  - archaeology deep learning
+  - heritage buildings point cloud deep learning
+  - historical maps deep learning
+  - historical newspapers OCR
+
+# Recherches sur le Hub Hugging Face (datasets et modèles). Le Hub cherche dans
+# le nom du dépôt, d'où des mots courts plutôt que des phrases.
+hf_search:
+  - heritage
+  - museum
+  - manuscript
+  - artwork
+  - archaeolog
+  - htr
+  - newspaper
+  - archives
+  - medieval
+
+# Nombre maximal de résultats demandés par requête et par source.
+per_query: 25
+# Nombre maximal de nouvelles entrées ajoutées par source et par exécution,
+# pour garder la relecture faisable.
+max_new_per_source: 25
+
+# Filtre de pertinence : il faut au moins un terme de chaque liste.
+relevance:
+  heritage:
+    - cultural heritage
+    - heritage
+    - museum
+    - archives
+    - archival
+    - national archive
+    - library collection
+    - manuscript
+    - historical document
+    - historical newspaper
+    - historical map
+    - historic map
+    - incunabul
+    - artwork
+    - painting
+    - fine art
+    - art histor
+    - archaeolog
+    - archeolog
+    - epigraph
+    - inscription
+    - papyr
+    - cuneiform
+    - palaeograph
+    - paleograph
+    - monument
+    - built heritage
+    - historic building
+    - digital humanities
+    - glam
+    - patrimoine
+  ai:
+    - deep learning
+    - machine learning
+    - neural
+    - artificial intelligence
+    - transformer
+    - convolutional
+    - cnn
+    - large language model
+    - llm
+    - vision-language
+    - vision language
+    - diffusion model
+    - generative
+    - computer vision
+    - natural language processing
+    - nlp
+    - ocr
+    - htr
+    - handwritten text recognition
+    - ground truth
+    - training data
+    - self-supervised
+    - foundation model
+    - embedding
+    - clip
+
+# Classification : valeur du vocabulaire -> mots-clés qui la déclenchent.
+# Une entrée sans aucune tâche ou sans aucun type de patrimoine reconnu est
+# écartée (le schéma les rend obligatoires).
+tasks:
+  classification: [classification, classifier, categoriz, style recognition]
+  object-detection: [object detection, yolo, faster r-cnn, detr]
+  segmentation: [segmentation, u-net]
+  ocr-htr: [ocr, optical character recognition, htr, handwritten text recognition, handwriting recognition, text recognition, transkribus]
+  layout-analysis: [layout analysis, document layout, page layout, baseline detection, text line detection, page segmentation, reading order]
+  image-captioning: [captioning, image caption, image description]
+  retrieval: [retrieval, search engine, similarity search, image search, re-identification, question answering, rag]
+  3d-reconstruction: [3d reconstruction, photogrammetry, point cloud, nerf, gaussian splatting, 3d model, structure from motion, digital twin, hbim]
+  restoration: [restoration, inpainting, colorization, colourization, denoising, virtual unwrapping, super-resolution, damage]
+  dating-attribution: [dating of, automatic dating, date estimation, authorship, writer identification, scribe identification, artist identification, artist attribution, attribution of, provenance]
+  named-entity-recognition: [named entity, ner, entity recognition, entity linking, entity extraction]
+  information-extraction: [information extraction, knowledge graph, relation extraction, structured extraction, table extraction]
+  translation-transcription: [machine translation, transliteration, normalization of historical, post-correction]
+  metadata-enrichment: [metadata, cataloguing, cataloging, iconclass, linked data, subject indexing, wikidata]
+  affective-analysis: [emotion, affective, sentiment, aesthetic]
+  generation: [image generation, text generation, text-to-image, diffusion model, style transfer, gan, lora, generated images]
+
+heritage_types:
+  artworks: [artwork, painting, fine art, art histor, visual art, sculpture, artist, wikiart, iconograph]
+  manuscripts: [manuscript, handwritten, handwriting, medieval, codex, palaeograph, paleograph, papyr, charter, scribe]
+  printed-documents: [printed, newspaper, early modern book, incunabul, historical book, historical print, historical text, historical document]
+  archives: [archives, archival, census, parish register, civil register, notarial]
+  photographs: [photograph, historical photo, photo collection, glass plate]
+  maps: [historical map, historic map, old map, map collection, cartograph, cadastr]
+  museum-objects: [museum object, museum artifact, museum artefact, museum collection, cultural artifact, cultural artefact, ceramic, pottery, porcelain, coin, numismat, textile, specimen]
+  archaeology: [archaeolog, archeolog, excavation, epigraph, inscription, cuneiform, oracle bone, rock art, ancient language, ancient script]
+  built-heritage: [built heritage, architectural heritage, historic architecture, heritage building, historic building, historical building, monument, temple, church, cathedral, facade, hbim, historic site]
+  audiovisual: [audiovisual, film archive, video archive, broadcast, sound archive, film heritage]
+  intangible: [intangible, folk, music, dance, opera, endangered language, oral histor, traditional craft, traditional music]
+
+modalities:
+  image: [image, visual, photograph, painting, vision, scan]
+  text: [text, ocr, htr, language model, nlp, transcription, document]
+  3d: [3d, point cloud, mesh, photogrammetry, lidar]
+  audio: [audio, speech, music, sound]
+  video: [video, film]
+  multimodal: [multimodal, multi-modal, vision-language, vision language, clip]
+  metadata: [metadata, linked data, knowledge graph]
+
+# Indices dans le titre qu'un article présente un dataset ou un benchmark :
+# l'entrée reste dans articles.yml, avec une note pour créer l'entrée liée.
+hints:
+  dataset: [dataset, corpus, data set, collection of]
+  benchmark: [benchmark, challenge, shared task, competition, leaderboard]

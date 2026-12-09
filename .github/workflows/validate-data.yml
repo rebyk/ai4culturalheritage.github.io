@@ -2,9 +2,9 @@ name: Valider les données
 
 on:
   push:
-    paths: ["data/**", "schema/**", "scripts/validate.py", ".github/workflows/validate-data.yml"]
+    paths: ["data/**", "schema/**", "scripts/**", "tests/**", ".github/workflows/validate-data.yml"]
   pull_request:
-    paths: ["data/**", "schema/**", "scripts/validate.py", ".github/workflows/validate-data.yml"]
+    paths: ["data/**", "schema/**", "scripts/**", "tests/**", ".github/workflows/validate-data.yml"]
 
 jobs:
   validate:
@@ -16,3 +16,4 @@ jobs:
           python-version: "3.12"
       - run: pip install -r scripts/requirements.txt
       - run: python scripts/validate.py
+      - run: pip install pytest && python -m pytest -q tests/
