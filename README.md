@@ -42,9 +42,13 @@ Welcome to **Deep Learning for Cultural Heritage**, a platform dedicated to expl
 │   └── vocabulary.yml         # Valeurs autorisées : tâches, types de patrimoine, modalités…
 ├── scripts/
 │   ├── validate.py            # Vérifie data/ contre le schéma et le vocabulaire
+│   ├── collect.py             # Collecte automatique des nouveautés (sources ouvertes)
+│   ├── collect_config.yml     # Requêtes, filtre de pertinence et règles de classement
 │   └── requirements.txt
+├── tests/                     # Tests hors ligne de la collecte
 └── .github/workflows/
-    └── validate-data.yml      # Lance la validation à chaque push ou PR touchant data/
+    ├── validate-data.yml      # Validation + tests à chaque push ou PR touchant data/ ou scripts/
+    └── collect.yml            # Collecte hebdomadaire qui ouvre une PR à relire
 ```
 
 ## Données de l'état de l'art
@@ -64,6 +68,26 @@ Valider localement :
 pip install -r scripts/requirements.txt
 python scripts/validate.py
 ```
+
+## Collecte automatique
+
+Chaque lundi, le workflow `collect.yml` lance `scripts/collect.py`, qui interroge arXiv, OpenAlex,
+Semantic Scholar, Hugging Face (articles, datasets, modèles) et Zenodo (datasets) sur les 8 derniers
+jours. Il garde les résultats qui parlent à la fois de patrimoine et d'IA, écarte ceux déjà présents
+dans `data/` (par DOI, identifiant arXiv, URL ou titre), les classe avec le vocabulaire contrôlé,
+puis les ajoute en `to_review`. Le workflow ouvre une PR sur la branche `collecte/auto` ; si la PR
+précédente n'est pas encore fusionnée, les nouveautés s'y ajoutent.
+
+Relire une PR de collecte : corriger chaque entrée puis la passer en `validated`, ou la passer en
+`rejected`. Les entrées `rejected` restent dans les fichiers pour ne pas être reproposées.
+
+- Lancer à la main : onglet Actions > « Collecte hebdomadaire » > Run workflow (fenêtre en jours réglable).
+- En local : `python scripts/collect.py --days 30 --dry-run`.
+- Régler les requêtes et le classement : `scripts/collect_config.yml`.
+- Clés facultatives (secrets du dépôt) : `OPENALEX_API_KEY`, `S2_API_KEY`. Sans clé, Semantic Scholar
+  refuse le plus souvent les appels venant de GitHub Actions (erreur 429).
+- Prérequis : Settings > Actions > General > « Allow GitHub Actions to create and approve pull requests ».
+- Papers with Code a fermé en juillet 2025 ; ses pages renvoient vers Hugging Face, déjà interrogé.
 
 ## Contributing
 

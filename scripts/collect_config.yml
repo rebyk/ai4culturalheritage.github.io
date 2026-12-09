@@ -26,10 +26,9 @@ hf_search:
   - manuscript
   - artwork
   - archaeolog
-  - historical
   - htr
-  - painting
   - newspaper
+  - archives
   - medieval
 
 # Nombre maximal de résultats demandés par requête et par source.
