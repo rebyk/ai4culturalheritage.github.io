@@ -1,0 +1,949 @@
+diff --git a/data/articles.yml b/data/articles.yml
+index 7f0a8e1..4219737 100644
+--- a/data/articles.yml
++++ b/data/articles.yml
+@@ -18,3 +18,445 @@
+   added: 2026-12-09
+   source: manual
+   status: validated
++
++- id: preserve-my-heritage-shape-informed-neural-2026
++  kind: article
++  title: 'Preserve my Heritage: A Shape-Informed Neural Framework for Damage Analysis and Segmentation
++    in Cultural Artifacts'
++  year: 2026
++  authors: [Thiago Freitas dos Santos, Nadia Magnenat-Thalmann]
++  venue: arXiv
++  summary: Automated damage analysis of Cultural Heritage (CH) artifacts is critical for conservation,
++    documentation, and digital reconstruction. However, damage often combines surface degradation with
++    structural loss from missing parts, making its identification from single-view RGB images, the primary
++    visual records in museum and archival collections, challenging.
++  tasks: [segmentation, restoration]
++  heritage_types: [archives, museum-objects]
++  modalities: [image, text]
++  links:
++    arxiv: '2611.39211'
++  added: 2026-12-09
++  source: arxiv
++  status: to_review
++  notes: Ajouté automatiquement depuis arxiv (aussi trouvé via arxiv). Résumé = début du résumé d'origine,
++    à reformuler. Vérifier le classement.
++
++- id: atunda-building-afrogenic-dance-movement-dataset-2026
++  kind: article
++  title: 'Atunda: Building an Afrogenic Dance Movement Dataset for AI-Driven Classification'
++  year: 2026
++  authors: [Diego Carrascosa, Tristan Pank, Qudus Onikeku, Mas'ud Onikeku, Jeremy A Frusco, Osubi Craig,
++    Angelos Barmpoutis]
++  venue: arXiv
++  summary: This paper introduces Atunda, the first systematically collected video dataset of Afrogenic
++    dance moves, designed for training and evaluating deep learning models for movement classification.
++    The first phase of the dataset includes nearly 400 videos covering 13 distinct dance moves from African
++    and African Diaspora performative culture, making it the first AI-ready resource of its kind.
++  tasks: [classification]
++  heritage_types: [intangible]
++  modalities: [video]
++  links:
++    arxiv: '2611.34649'
++  added: 2026-12-09
++  source: arxiv
++  status: to_review
++  notes: 'Ajouté automatiquement depuis arxiv. Résumé = début du résumé d''origine, à reformuler. Vérifier
++    le classement. Semble présenter un dataset : créer l''entrée dans datasets.yml et la relier.'
++
++- id: 3d-gaussian-splatting-construction-fundamentals-applications-2026
++  kind: article
++  title: 3D gaussian splatting in construction - fundamentals and applications
++  year: 2026
++  authors: [Niels Bartels, Urs Riedlinger, Georgios Toubekis, Philipp Hagedorn, Patrick Herbers, Fabio
++      Pinto da Silva, Carlos Berta Dohrn, Lorenz Krefft, Ludwig Hoegner, Cornelius Preidel, et al.]
++  venue: arXiv
++  summary: 3D Gaussian Splatting (3DGS) has rapidly emerged as a volumetric rendering technique that reconstructs
++    photorealistic, real-time-navigable scenes from ordinary images or video, offering a low-cost and
++    accessible alternative to established reality-capture methods such as terrestrial laser scanning,
++    LiDAR, and photogrammetry. Its potential for the Architecture, Engineering, Construction and…
++  tasks: [segmentation, 3d-reconstruction, restoration]
++  heritage_types: [built-heritage, intangible]
++  modalities: [image, text, 3d, video]
++  links:
++    arxiv: '2612.07166'
++    doi: 10.36680/j.itcon.2026.060
++  added: 2026-12-09
++  source: arxiv
++  status: to_review
++  notes: Ajouté automatiquement depuis arxiv. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: task-level-bias-taxonomy-historical-image-2026
++  kind: article
++  title: A Task-Level Bias Taxonomy for Historical Image Retrieval
++  year: 2026
++  authors: [Omkar Gavali, Ratan Sebastian, Christoph Rippe, Ralph Ewerth, Anett Hoppe]
++  venue: arXiv
++  summary: In recent decades, galleries, libraries, archives, and museums (GLAM institutions) have digitised
++    vast amounts of cultural heritage material, including historical imagery. A major challenge in making
++    these collections publicly accessible is enabling effective search and discovery.
++  tasks: [retrieval, metadata-enrichment]
++  heritage_types: [archives, photographs]
++  modalities: [image, metadata]
++  links:
++    arxiv: '2611.26019'
++  added: 2026-12-09
++  source: arxiv
++  status: to_review
++  notes: Ajouté automatiquement depuis arxiv. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: bharatsynthqa-context-grounded-question-answering-dataset-2026
++  kind: article
++  title: 'BharatSynthQA: A Context-Grounded Question Answering Dataset on Indian Temples and Religious
++    Heritage'
++  year: 2026
++  authors: [Riya Naik, Shivam Sharma, Swati Agarwal]
++  venue: arXiv
++  summary: India's temples and other places of worship are among its richest repositories of cultural
++    heritage, bringing together religious tradition, history, architecture, and art. Due to the widespread
++    curiosity, people increasingly turn to Artificial Intelligence (AI) assistants for information about
++    them.
++  tasks: [retrieval]
++  heritage_types: [built-heritage]
++  links:
++    arxiv: '2611.11952'
++  added: 2026-12-09
++  source: arxiv
++  status: to_review
++  notes: 'Ajouté automatiquement depuis arxiv. Résumé = début du résumé d''origine, à reformuler. Vérifier
++    le classement. Semble présenter un dataset : créer l''entrée dans datasets.yml et la relier.'
++
++- id: human-centric-content-based-image-retrieval-2026
++  kind: article
++  title: Human-centric Content-based Image Retrieval for the Visual Arts
++  year: 2026
++  authors: [Nicolas Nadisic, Eva Coudyzer, Aleksandra Pizurica]
++  venue: arXiv
++  summary: 'Content-based image retrieval (CBIR) offers a promising way to navigate the growing digital
++    collections of art images, where textual metadata is often sparse and rarely describes visual content.
++    Existing art-focused CBIR systems rely on convolutional networks fine-tuned for style classification:
++    their embeddings become specialized to artistic style and transfer poorly to other criteria, and they…'
++  tasks: [classification, retrieval, metadata-enrichment]
++  heritage_types: [artworks]
++  modalities: [image, metadata]
++  links:
++    arxiv: '2612.03723'
++  added: 2026-12-09
++  source: arxiv
++  status: to_review
++  notes: Ajouté automatiquement depuis arxiv. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: analyzing-atypical-local-features-museum-artifacts-2026
++  kind: article
++  title: Analyzing Atypical Local Features in Museum Artifacts using Generative Image Inpainting
++  year: 2026
++  authors: [Maho Kinoshita, Wakana Kuwata, Ryota Mibayashi, Hiroaki Ohshima]
++  venue: arXiv
++  summary: This study proposes a method for analyzing local visual features in museum artifacts that may
++    appear atypical or unexpected. Objects in the same category often share a similar overall shape, while
++    local details such as patterns, decorations, and facial expressions may reflect regional or cultural
++    characteristics.
++  tasks: [restoration, generation]
++  heritage_types: [museum-objects]
++  modalities: [image]
++  links:
++    arxiv: '2611.28549'
++  added: 2026-12-09
++  source: arxiv
++  status: to_review
++  notes: Ajouté automatiquement depuis arxiv. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: generalization-text-line-segmentation-htr-historical-2026
++  kind: article
++  title: Generalization of Text Line Segmentation for HTR in Historical Documents
++  year: 2026
++  authors: [Gayan H. Pathirage, Stephan M. Unter, Simon Corbillé, Elisa H. Barney Smith]
++  venue: arXiv
++  summary: In this paper we investigate the generalization capability of state-of-the-art object detection
++    models (Hi-SAM, YOLO, and RT-DETR) for the automatic segmentation of text lines in historical documents.
++    Generalization is needed because it is not practical for museums and archives to produce large amounts
++    of labeled samples for each new collection.
++  tasks: [object-detection, segmentation, ocr-htr]
++  heritage_types: [printed-documents, archives]
++  modalities: [image, text]
++  links:
++    arxiv: '2611.24726'
++  added: 2026-12-09
++  source: arxiv
++  status: to_review
++  notes: Ajouté automatiquement depuis arxiv. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: dra-htr-disentangling-representation-adaptation-handwritten-2026
++  kind: article
++  title: 'DRA-HTR: Disentangling Representation and Adaptation for Handwritten Text Recognition'
++  year: 2026
++  authors: [Gayan H. Pathirage, Florent Imbert, Denis Coquenet, Elisa H. Barney Smith]
++  venue: arXiv
++  summary: Handwritten text recognition (HTR), particularly when applied to historical documents, remains
++    challenging due to the scarcity of annotated data and the substantial domain shifts caused by variations
++    in handwriting styles, document degradation, acquisition conditions, and linguistic characteristics.
++    While large amounts of unlabeled target-domain data are often available, effectively exploiting…
++  tasks: [ocr-htr]
++  heritage_types: [manuscripts, printed-documents]
++  modalities: [image, text]
++  links:
++    arxiv: '2611.18143'
++  added: 2026-12-09
++  source: arxiv
++  status: to_review
++  notes: Ajouté automatiquement depuis arxiv. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: word-level-alignment-ocr-ground-truth-2026
++  kind: article
++  title: Word-Level Alignment of OCR and Ground Truth under Zoning and Reading-Order Errors
++  year: 2026
++  authors: [Fonseca Cacho, Jorge Ramón]
++  venue: arXiv
++  summary: OCR post-processing needs OCR text aligned word by word with its ground truth. Data sets rarely
++    provide that mapping, and a monotone aligner can lose its place when zoning errors permute the reading
++    order.
++  tasks: [ocr-htr, layout-analysis]
++  heritage_types: [printed-documents]
++  modalities: [text]
++  links:
++    arxiv: '2611.13752'
++  added: 2026-12-09
++  source: arxiv
++  status: to_review
++  notes: Ajouté automatiquement depuis arxiv. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: governing-ai-enabled-cultural-heritage-protection-2026
++  kind: article
++  title: 'Governing AI-Enabled Cultural Heritage Protection in China: Cultural Data, Authenticity, and
++    a Risk-Based Framework'
++  year: 2026
++  authors: [Li Yongxin]
++  venue: PhilPapers (PhilPapers Foundation)
++  summary: Artificial intelligence is increasingly used to document, classify, monitor, reconstruct, and
++    communicate cultural heritage. In China, these uses are governed not by a single heritage-AI statute
++    but by overlapping rules on cultural relics, intangible cultural heritage, data security, personal
++    information, copyright, generative AI services, and synthetic-content labeling.
++  tasks: [dating-attribution]
++  heritage_types: [intangible]
++  modalities: [image, text]
++  links:
++    doi: 10.17613/91paj-r3s73
++    paper: https://philpapers.org/rec/LIGACZ
++  added: 2026-12-09
++  source: openalex
++  status: to_review
++  notes: Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
++    d'origine, à reformuler. Vérifier le classement.
++
++- id: near-duplicate-leakage-fine-art-classification-2026
++  kind: article
++  title: 'Near-duplicate Leakage in Fine-art Classification: A Leakage-controlled Evaluation Protocol
++    and Multi-Seed Benchmark with Perceptual Hash Deduplication'
++  year: 2026
++  authors: [Haitham Qutaiba Ghadhban]
++  venue: International journal of intelligent engineering and systems
++  summary: Random splits of fine-art datasets that contain near-duplicate images inflate accuracy estimates,
++    and ensemble stacking protocols rarely document whether meta-classifier training is free from leakage.
++    We propose and apply a fully documented, leakage-controlled evaluation protocol to the Best Artworks
++    of All Time dataset.
++  tasks: [classification]
++  heritage_types: [artworks]
++  modalities: [image, text]
++  links:
++    doi: 10.22266/ijies2026.1231.71
++    paper: https://doi.org/10.22266/ijies2026.1231.71
++  added: 2026-12-09
++  source: openalex
++  status: to_review
++  notes: 'Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
++    d''origine, à reformuler. Vérifier le classement. Semble présenter un benchmark : créer l''entrée
++    dans benchmarks.yml et la relier.'
++
++- id: construction-digital-model-inheritance-development-henan-2026
++  kind: article
++  title: Construction of a digital model for the inheritance and development of Henan Opera music based
++    on multimodal deep learning
++  year: 2026
++  authors: [Xiumei Ren]
++  venue: Discover Artificial Intelligence
++  summary: Henan opera, a quintessential traditional Chinese art form, faces preservation challenges due
++    to modern entertainment influences and declining audience engagement. The goal is to construct a multimodal
++    deep learning (DL) model that combines audio, visual, and textual features for an accurate classification
++    of emotions in Henan opera performances to enable digital preservation and cultural…
++  tasks: [classification, restoration, affective-analysis]
++  heritage_types: [intangible]
++  modalities: [image, audio, video, multimodal]
++  links:
++    doi: 10.1007/s44163-026-02691-1
++    paper: https://doi.org/10.1007/s44163-026-02691-1
++  added: 2026-12-09
++  source: openalex
++  status: to_review
++  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: are-we-culturally-ai-ready-responsible-2026
++  kind: article
++  title: Are We Culturally AI-Ready? Towards Responsible AI Governance for the Cultural Sector
++  year: 2026
++  authors: [Andreas Giorgallis, Aline Iramina, Charles Mak]
++  venue: Explore Bristol Research
++  summary: Artificial intelligence (AI) is advancing rapidly, with significant implications for the cultural
++    sector, including the protection, management, and transmission of cultural heritage. These implications
++    range from digitization and provenance research in museums and archives to the safeguarding and revitalization
++    of intangible cultural heritage held by Indigenous peoples, minority groups, and…
++  tasks: [classification, dating-attribution]
++  heritage_types: [archives, intangible]
++  modalities: [text]
++  links:
++    doi: 10.5281/zenodo.24723056
++    paper: https://research-information.bris.ac.uk/en/publications/c7337000-d16f-4e92-946c-938ab5fa48c7
++  added: 2026-12-09
++  source: openalex
++  status: to_review
++  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: quantitative-assessment-periodic-consistency-ming-blue-2026
++  kind: article
++  title: Quantitative Assessment of Periodic Consistency for Ming Blue-and-White Porcelain Interlocking
++    Floral Patterns
++  year: 2026
++  authors: [Xin Zhang, Dmitry Galkin]
++  venue: Research Square
++  summary: Periodic ornament regeneration poses a core challenge for the digital preservation of intangible
++    cultural heritage (ICH). A major obstacle has been the absence of quantitative metrics capable of
++    capturing unit-level consistency.
++  tasks: [generation]
++  heritage_types: [museum-objects, intangible]
++  links:
++    doi: 10.21203/rs.3.rs-11335796/v1
++    paper: https://doi.org/10.21203/rs.3.rs-11335796/v1
++  added: 2026-12-09
++  source: openalex
++  status: to_review
++  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: advancing-multimodal-large-language-models-oracle-2026
++  kind: article
++  title: Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded
++    Chain-of-Thought
++  year: 2026
++  authors: [Zijian Chen, Wenjie Hua, Tingzhu Chen, Wenjun Zhang, Zhai Guangtao]
++  venue: arXiv
++  summary: Accurate Oracle Bone Inscriptions (OBI) interpretation often involves progressive visual focusing
++    and contextual reasoning, characteristics commonly observed in expert workflows. While recent Multimodal
++    Large Language Models (MLLMs) demonstrate promising OBI understanding capabilities, their holistic
++    perception paradigm tends to process the entire rubbing as a monolithic visual input,…
++  tasks: [layout-analysis]
++  heritage_types: [archaeology]
++  modalities: [image, text, multimodal]
++  links:
++    doi: 10.48550/arxiv.2612.07018
++    arxiv: '2612.07018'
++    paper: https://arxiv.org/abs/2612.07018
++  added: 2026-12-09
++  source: openalex
++  status: to_review
++  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: digital-archives-historical-research-opportunities-challenges-2026
++  kind: article
++  title: 'DIGITAL ARCHIVES AND HISTORICAL RESEARCH: OPPORTUNITIES, CHALLENGES, AND IMPLICATIONS FOR HISTORICAL
++    KNOWLEDGE'
++  year: 2026
++  authors: [Andriyanto, Erwinsyah Satria, Sutrisno, Reviandari Widyatiningtyes]
++  venue: International Journal of Education and Social Science Studies
++  summary: Digital archives have altered the conditions under which historical evidence is discovered,
++    examined, interpreted, and shared. This article critically synthesizes scholarship on digitized archival
++    surrogates, born-digital records, computational methods, archival metadata, and the politics of digital
++    access.
++  tasks: [ocr-htr, dating-attribution, metadata-enrichment]
++  heritage_types: [archives]
++  modalities: [text, metadata]
++  links:
++    doi: 10.60153/ijesss.v2i2.400
++    paper: https://doi.org/10.60153/ijesss.v2i2.400
++  added: 2026-12-09
++  source: openalex
++  status: to_review
++  notes: 'Ajouté automatiquement depuis openalex. Résumé = début du résumé d''origine, à reformuler. Vérifier
++    le classement. Semble présenter un benchmark : créer l''entrée dans benchmarks.yml et la relier.'
++
++- id: ocr-pipeline-modern-japanese-newspapers-emphasis-2026
++  kind: article
++  title: 'An OCR Pipeline for Modern Japanese Newspapers with Emphasis on Archival Reliability: A Case
++    Study on the Chosen Jiho'
++  year: 2026
++  authors: [Young-Jung Yu, Sang-Ho Moon, Seong-Ho Park]
++  venue: The Journal of the Korean Institute of Information and Communication Engineering
++  summary: This study proposes an OCR pipeline for modern Japanese newspapers that ensures reliability
++    as a historical source. The proposed method consists of normalization through right-to-left vertical
++    layout restructuring, masking of furigana regions using line information from NDLOCR, character position
++    extraction from Google Cloud Vision results, and ensemble merging based on the confidence scores of…
++  tasks: [ocr-htr]
++  heritage_types: [printed-documents, archives]
++  modalities: [image, text]
++  links:
++    doi: 10.6109/jkiice.2026.30.11.2084
++    paper: https://doi.org/10.6109/jkiice.2026.30.11.2084
++  added: 2026-12-09
++  source: openalex
++  status: to_review
++  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: curriculum-learning-structured-extraction-historical-documents-2026
++  kind: article
++  title: 'Curriculum Learning for Structured Extraction from Historical Documents]{Curriculum Learning
++    for Structured Extraction from Historical Documents: Fine-tuning Vision-Language Models on Dutch Housing
++    Cards'
++  year: 2026
++  authors: [Melvin Wevers]
++  venue: Research Square
++  summary: 'Purpose: Historical administrative collections hold structured information thatmanual transcription
++    cannot unlock at scale. We investigate whether a small,locally deployable vision-language model can
++    be specialized to extract structuredrecords from approximately 475 thousand housing cards (woningkaarten,
++    1954–1989) of the Amsterdam City Archives more accurately than frontier commercialmodels.'
++  tasks: [information-extraction]
++  heritage_types: [printed-documents, archives]
++  modalities: [image, text, multimodal]
++  links:
++    doi: 10.21203/rs.3.rs-11621135/v1
++    paper: https://doi.org/10.21203/rs.3.rs-11621135/v1
++  added: 2026-12-09
++  source: openalex
++  status: to_review
++  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
++    le classement.
++
++- id: archaeo-ner-greek-dataset-benchmark-entity-2026
++  kind: article
++  title: 'Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts'
++  year: 2026
++  authors: [Stavroula Alexandropoulou, Prokopis Prokopidis]
++  venue: arXiv
++  summary: We present Archaeo-NER-Greek, the first manually annotated Named Entity Recognition (NER) dataset
++    and benchmark for archaeological texts in Modern Greek, intended to support information extraction
++    and search over archaeological literature. The corpus comprises 1,464 sentences (5,126 entities) from
++    99 publications, reports, and catalogue descriptions, annotated with eight domain-specific…
++  tasks: [named-entity-recognition, information-extraction, generation]
++  heritage_types: [archaeology]
++  modalities: [text]
++  links:
++    arxiv: '2612.07830'
++    paper: https://huggingface.co/papers/2612.07830
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: 'Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d''origine, à reformuler.
++    Vérifier le classement. Semble présenter un dataset : créer l''entrée dans datasets.yml et la relier.
++    Semble présenter un benchmark : créer l''entrée dans benchmarks.yml et la relier.'
+diff --git a/data/datasets.yml b/data/datasets.yml
+index cd4cb77..46123cb 100644
+--- a/data/datasets.yml
++++ b/data/datasets.yml
+@@ -34,3 +34,328 @@
+   added: 2026-12-09
+   source: manual
+   status: validated
++
++- id: funes-3d-gaussian-splatting-cultural-heritage-2026
++  kind: dataset
++  title: FUNES 3D Gaussian Splatting Cultural Heritage Collection
++  year: 2026
++  authors: [FUNESWORLD]
++  venue: Hugging Face Hub
++  summary: FUNES 3D Gaussian Splatting Cultural Heritage Collection A curated collection of four flagship
++    archaeological and cultural heritage sites reconstructed with 3D Gaussian Splatting and packaged in
++    PlayCanvas compressed .sog (Spatially Ordered Gaussians) format by FUNES.WORLD for real-time WebGL2/WebGPU
++    browser inspection and spatial preservation research. Canonical Dataset Page:…
++  tasks: [3d-reconstruction]
++  heritage_types: [archaeology]
++  modalities: [3d]
++  links:
++    data: https://huggingface.co/datasets/FUNESWORLD/3dgs-cultural-heritage
++    website: https://huggingface.co/datasets/FUNESWORLD/3dgs-cultural-heritage
++  license: cc-by-nc-4.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
++    Vérifier le classement.
++
++- id: museum-artist-records-wikidata-2026
++  kind: dataset
++  title: museum artist records to wikidata
++  year: 2026
++  authors: [test-authoring]
++  venue: Hugging Face Hub
++  summary: museum-artist-records-to-wikidata Unchanged mirror of public source data, taken on 2026-11-17.
++    Each folder is one source, laid out as published.
++  tasks: [metadata-enrichment]
++  heritage_types: [artworks]
++  links:
++    data: https://huggingface.co/datasets/test-authoring/museum-artist-records-to-wikidata
++    website: https://huggingface.co/datasets/test-authoring/museum-artist-records-to-wikidata
++  license: cc0-1.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
++    Vérifier le classement.
++
++- id: manuscript-bench-2026
++  kind: dataset
++  title: Manuscript Bench
++  year: 2026
++  authors: [konstantinkozhin]
++  venue: Hugging Face Hub
++  summary: Manuscript Bench Historical Russian Text Line Detection · v1.0 Manuscript Bench is a benchmark
++    for finding text lines on scanned pages of historical Russian documents. Its first release covers
++    550 pages and 17,927 annotated lines from printed books and nineteenth-century archival reports.
++  tasks: [ocr-htr, layout-analysis]
++  heritage_types: [manuscripts, printed-documents, archives]
++  modalities: [image, text]
++  links:
++    data: https://huggingface.co/datasets/konstantinkozhin/Manuscript-Bench
++    website: https://huggingface.co/datasets/konstantinkozhin/Manuscript-Bench
++  license: mit
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
++    Vérifier le classement.
++
++- id: risk-preference-steering-vectors-manuscript-data-2026
++  kind: dataset
++  title: Risk-preference steering vectors - manuscript data
++  year: 2026
++  authors: [smazioud]
++  venue: Hugging Face Hub
++  summary: 'Risk-preference steering vectors: manuscript data This repo holds the data behind the figures
++    and tables of the manuscript on risk-preference steering vectors in Llama 3.1 70B Instruct (NF4).
++    It contains run outputs, the prompt banks, the steering vectors and their freezes, the LoRA adapters,
++    and the scripts that turn run summaries into the paper''s figures.'
++  tasks: [generation]
++  heritage_types: [manuscripts]
++  links:
++    data: https://huggingface.co/datasets/smazioud/risk-steering-manuscript-data
++    website: https://huggingface.co/datasets/smazioud/risk-steering-manuscript-data
++  license: cc-by-4.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
++    Vérifier le classement.
++
++- id: manuscript-turns-2026
++  kind: dataset
++  title: Manuscript Turns
++  year: 2026
++  authors: [foliokestrel]
++  venue: Hugging Face Hub
++  summary: Manuscript Turns Which way should a scanned manuscript turn to make its writing readable? These
++    83 historical spreads include handwritten registers, lists and correspondence, a printed chapter,
++    and a nearly blank opening.
++  tasks: [classification]
++  heritage_types: [manuscripts, printed-documents, archives]
++  modalities: [image, text]
++  links:
++    data: https://huggingface.co/datasets/foliokestrel/manuscript-turns
++    website: https://huggingface.co/datasets/foliokestrel/manuscript-turns
++  license: cc-by-sa-4.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
++    Vérifier le classement.
++
++- id: artnap-public-domain-artworks-2026
++  kind: dataset
++  title: Artnap public domain artworks
++  year: 2026
++  authors: [artnap]
++  venue: Hugging Face Hub
++  summary: Artnap public domain artworks A list of about 310,000 public domain artworks shown on Artnap,
++    one row per work. Each row gives the title and artist with the year and the museum or library that
++    holds the work.
++  tasks: [metadata-enrichment]
++  heritage_types: [artworks]
++  links:
++    data: https://huggingface.co/datasets/artnap/public-domain-artworks
++    website: https://huggingface.co/datasets/artnap/public-domain-artworks
++  license: cc0-1.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
++    Vérifier le classement.
++
++- id: tirhuta-mithilakshar-historical-ocr-2026
++  kind: dataset
++  title: tirhuta mithilakshar historical ocr
++  year: 2026
++  authors: [vishnujha]
++  venue: Hugging Face Hub
++  summary: Tirhuta (Mithilakshar) Synthetic Archival OCR Dataset & Locked Historical Benchmark Open-source
++    archival training dataset and locked real-manuscript evaluation benchmark for word- and line-level
++    Optical Character Recognition of historical Tirhuta (Mithilakshar) manuscripts—the traditional script
++    of the Maithili language. Dataset Configurations historical_benchmark (Locked Real Manuscript…
++  tasks: [ocr-htr]
++  heritage_types: [manuscripts, archives]
++  modalities: [text]
++  links:
++    data: https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr
++    website: https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr
++  license: cc-by-sa-4.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
++    Vérifier le classement.
++
++- id: polymarket-top-500-settled-historical-odds-2026
++  kind: dataset
++  title: Polymarket Top-500 Settled Historical Odds Trajectories (CLOB prices-history) (500-Row Verified
++    Sample)
++  year: 2026
++  authors: [shinnjr]
++  venue: Hugging Face Hub
++  summary: Polymarket Top-500 Settled Historical Odds Trajectories (CLOB prices-history) — Verified Point-in-Time
++    Sample Curated by James Shinn as part of Kopek Tides — the sovereign ground-truth public-record data
++    lake (2.36B+ verified rows, 44+ multi-year primary archives, SHA-256 Merkle provenance, zero third-party
++    cloud database lock-in). This repository contains a verified 500-row sample…
++  tasks: [dating-attribution]
++  heritage_types: [archives]
++  links:
++    data: https://huggingface.co/datasets/shinnjr/kopektides-polymarket-historical-price-curves
++    website: https://huggingface.co/datasets/shinnjr/kopektides-polymarket-historical-price-curves
++  license: cc0-1.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
++    Vérifier le classement.
++
++- id: bnl-historical-newspaper-ocr-lines-paragraphs-2026
++  kind: dataset
++  title: BnL Historical Newspaper OCR (Lines & Paragraphs)
++  year: 2026
++  authors: [MarcoPerson]
++  venue: Hugging Face Hub
++  summary: BnL Historical Newspaper OCR Datasets (Lines & Paragraphs) Open OCR ground-truth datasets derived
++    from the digitized historical newspapers of the Bibliothèque nationale du Luxembourg (BnL), in Antiqua
++    and Fraktur type, at line and paragraph level. They support the experiments of the ICDAR 2026 paper
++    A Benchmark of State-Space Models vs.
++  tasks: [ocr-htr]
++  heritage_types: [printed-documents]
++  modalities: [text]
++  links:
++    data: https://huggingface.co/datasets/MarcoPerson/bnl-historical-newspaper-ocr
++    website: https://huggingface.co/datasets/MarcoPerson/bnl-historical-newspaper-ocr
++  license: cc-by-4.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face (aussi trouvé via hugging-face). Résumé = début du
++    résumé d'origine, à reformuler. Vérifier le classement.
++
++- id: national-archives-latvia-latvian-htr-dataset-2026
++  kind: dataset
++  title: National Archives of Latvia – Latvian HTR Dataset
++  year: 2026
++  authors: [LatvijasNacionalaisArhivs]
++  venue: Hugging Face Hub
++  summary: National Archives of Latvia – Latvian HTR Dataset Overview This dataset is maintained by the
++    National Archives of Latvia (Latvijas Nacionālais arhīvs, LNA). It brings together historical Latvian-language
++    archival materials prepared for handwritten text recognition (HTR), document layout analysis and related
++    research in document understanding.
++  tasks: [ocr-htr, layout-analysis]
++  heritage_types: [manuscripts, archives]
++  modalities: [text]
++  links:
++    data: https://huggingface.co/datasets/LatvijasNacionalaisArhivs/latvian-htr
++    website: https://huggingface.co/datasets/LatvijasNacionalaisArhivs/latvian-htr
++  license: cc-by-4.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
++    Vérifier le classement.
++
++- id: indian-paintings-synthetic-damage-2026
++  kind: dataset
++  title: indian paintings synthetic damage
++  year: 2026
++  authors: [RISHIKAMASHETTY]
++  venue: Hugging Face Hub
++  tasks: [restoration]
++  heritage_types: [artworks]
++  modalities: [image]
++  links:
++    data: https://huggingface.co/datasets/RISHIKAMASHETTY/indian-paintings-synthetic-damage
++    website: https://huggingface.co/datasets/RISHIKAMASHETTY/indian-paintings-synthetic-damage
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
++
++- id: newspapers-pictures-digital-commonwealth-2026
++  kind: dataset
++  title: Newspapers in pictures — Digital Commonwealth
++  year: 2026
++  authors: [tacman1123]
++  venue: Hugging Face Hub
++  summary: Newspapers in pictures Search 444 Digital Commonwealth still images from 6 institutions by
++    describing a scene. The 512-dimensional CLIP vectors were computed from pixels.
++  tasks: [retrieval]
++  heritage_types: [printed-documents]
++  modalities: [image, multimodal]
++  links:
++    data: https://huggingface.co/datasets/tacman1123/digital-commonwealth-newspaper-images
++    website: https://huggingface.co/datasets/tacman1123/digital-commonwealth-newspaper-images
++  license: other
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
++    Vérifier le classement.
++
++- id: digital-commonwealth-newspaper-related-images-clip-2026
++  kind: dataset
++  title: Digital Commonwealth newspaper-related images with CLIP vectors
++  year: 2026
++  authors: [tacman1123]
++  venue: Hugging Face Hub
++  summary: Digital Commonwealth newspaper-related images with CLIP vectors Search 69 unique images from
++    six holding institutions by describing what you want to see. Every row contains an image vector, catalog
++    title, institutional attribution and links to the item and its IIIF image.
++  tasks: [retrieval]
++  heritage_types: [printed-documents]
++  modalities: [image, multimodal]
++  links:
++    data: https://huggingface.co/datasets/tacman1123/digital-commonwealth-newspaper-clip-pilot
++    website: https://huggingface.co/datasets/tacman1123/digital-commonwealth-newspaper-clip-pilot
++  license: other
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
++    Vérifier le classement.
++
++- id: searchable-words-historical-netherlands-newspapers-2026
++  kind: dataset
++  title: Searchable words in historical Netherlands newspapers
++  year: 2026
++  authors: [foliokestrel]
++  venue: Hugging Face Hub
++  summary: Which printed words can you find with OCR? Evaluate a search index against 1,622 reference
++    queries on 24 historical newspaper scans from the Netherlands.
++  tasks: [ocr-htr, retrieval]
++  heritage_types: [printed-documents]
++  modalities: [image, text]
++  links:
++    data: https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-newspaper-search
++    website: https://huggingface.co/datasets/foliokestrel/kb-impact-dutch-newspaper-search
++  license: cc0-1.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
++    Vérifier le classement.
++
++- id: gulf-ai-observatory-observatoire-de-l-2026
++  kind: dataset
++  title: Gulf AI Observatory | Observatoire de l'IA dans le Golfe | مرصد الذكاء الاصطناعي في الخليج
++  year: 2026
++  authors: ['Fresquet, Xavier']
++  venue: Zenodo
++  summary: Gulf AI Observatory v1.3.1 Documentary audit and reproducibility supplement This version adds
++    provenance and source-audit materials to the frozen v1.3.0 dataset (https://doi.org/10.5281/zenodo.24271040).
++    The earlier release is preserved byte for byte in baseline/.
++  tasks: [retrieval, dating-attribution, metadata-enrichment]
++  heritage_types: [manuscripts]
++  modalities: [text, metadata]
++  links:
++    doi: 10.5281/zenodo.24995187
++    data: https://zenodo.org/records/24995187
++  license: cc-by-4.0
++  added: 2026-12-09
++  source: zenodo
++  status: to_review
++  notes: Ajouté automatiquement depuis zenodo (aussi trouvé via zenodo). Résumé = début du résumé d'origine,
++    à reformuler. Vérifier le classement.
+diff --git a/data/methods.yml b/data/methods.yml
+index 212c5cf..ab95b2d 100644
+--- a/data/methods.yml
++++ b/data/methods.yml
+@@ -1,4 +1,160 @@
+ # Méthodes et modèles réutilisables (architectures, modèles pré-entraînés, pipelines).
+ # Les détails propres aux méthodes vont sous la clé « method ».
+ # Aucune entrée pour l'instant : la collecte automatique remplira ce fichier.
+-[]
++
++- id: strata-qwen2-5-7b-archaeology-lora-2026
++  kind: method
++  title: Strata Qwen2.5 7B Archaeology LoRA GGUF
++  year: 2026
++  authors: [mradermacher]
++  venue: Hugging Face Hub
++  tasks: [retrieval, generation]
++  heritage_types: [archaeology]
++  links:
++    code: https://huggingface.co/mradermacher/Strata-Qwen2.5-7B-Archaeology-LoRA-GGUF
++    website: https://huggingface.co/mradermacher/Strata-Qwen2.5-7B-Archaeology-LoRA-GGUF
++  license: apache-2.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
++
++- id: strata-qwen2-5-7b-archaeology-lora-2026-2
++  kind: method
++  title: Strata Qwen2.5 7B Archaeology LoRA
++  year: 2026
++  authors: [Srihari2020]
++  venue: Hugging Face Hub
++  tasks: [retrieval, generation]
++  heritage_types: [archaeology]
++  links:
++    code: https://huggingface.co/Srihari2020/Strata-Qwen2.5-7B-Archaeology-LoRA
++    website: https://huggingface.co/Srihari2020/Strata-Qwen2.5-7B-Archaeology-LoRA
++  license: apache-2.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
++
++- id: tesseract-nld-historical-newspapers-2026
++  kind: method
++  title: tesseract nld historical newspapers
++  year: 2026
++  authors: [foliokestrel]
++  venue: Hugging Face Hub
++  tasks: [ocr-htr]
++  heritage_types: [printed-documents]
++  modalities: [image, text]
++  links:
++    code: https://huggingface.co/foliokestrel/tesseract-nld-historical-newspapers
++    website: https://huggingface.co/foliokestrel/tesseract-nld-historical-newspapers
++  license: apache-2.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face (aussi trouvé via hugging-face). Vérifier le classement.
++
++- id: diffu-nemotron-parse-htr-2026
++  kind: method
++  title: diffu nemotron parse htr
++  year: 2026
++  authors: [Gabriel]
++  venue: Hugging Face Hub
++  tasks: [ocr-htr]
++  heritage_types: [manuscripts, archives]
++  modalities: [image, text]
++  links:
++    code: https://huggingface.co/Gabriel/diffu-nemotron-parse-htr
++    website: https://huggingface.co/Gabriel/diffu-nemotron-parse-htr
++  license: other
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
++
++- id: diffu-minicpm-ocr-htr-jev-2026
++  kind: method
++  title: diffu minicpm ocr htr jev
++  year: 2026
++  authors: [Gabriel]
++  venue: Hugging Face Hub
++  tasks: [ocr-htr]
++  heritage_types: [manuscripts, archives]
++  modalities: [image, text]
++  links:
++    code: https://huggingface.co/Gabriel/diffu-minicpm-ocr-htr-jev
++    website: https://huggingface.co/Gabriel/diffu-minicpm-ocr-htr-jev
++  license: apache-2.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
++
++- id: sdxl-oil-painting-lora-2026
++  kind: method
++  title: sdxl oil painting lora
++  year: 2026
++  authors: [zab45972]
++  venue: Hugging Face Hub
++  tasks: [generation]
++  heritage_types: [artworks]
++  modalities: [image]
++  links:
++    code: https://huggingface.co/zab45972/sdxl-oil-painting-lora
++    website: https://huggingface.co/zab45972/sdxl-oil-painting-lora
++  license: apache-2.0
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
++
++- id: rh-national-style-ink-painting-game-2026
++  kind: method
++  title: rh national style ink painting game anime style lora
++  year: 2026
++  authors: [RunningHubAI]
++  venue: Hugging Face Hub
++  tasks: [generation]
++  heritage_types: [artworks]
++  modalities: [image]
++  links:
++    code: https://huggingface.co/RunningHubAI/rh-national-style-ink-painting-game-anime-style-lora
++    website: https://huggingface.co/RunningHubAI/rh-national-style-ink-painting-game-anime-style-lora
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
++
++- id: rh-kontext-restore-painting-000003000-lora-2026
++  kind: method
++  title: rh kontext restore painting 000003000 lora
++  year: 2026
++  authors: [RunningHubAI]
++  venue: Hugging Face Hub
++  tasks: [generation]
++  heritage_types: [artworks]
++  modalities: [image]
++  links:
++    code: https://huggingface.co/RunningHubAI/rh-kontext-restore-painting-000003000-lora
++    website: https://huggingface.co/RunningHubAI/rh-kontext-restore-painting-000003000-lora
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
++
++- id: rh-national-style-xianxia-ink-wash-2026
++  kind: method
++  title: rh national style xianxia ink wash painting comic lora
++  year: 2026
++  authors: [RunningHubAI]
++  venue: Hugging Face Hub
++  tasks: [generation]
++  heritage_types: [artworks]
++  modalities: [image]
++  links:
++    code: https://huggingface.co/RunningHubAI/rh-national-style-xianxia-ink-wash-painting-comic-lora
++    website: https://huggingface.co/RunningHubAI/rh-national-style-xianxia-ink-wash-painting-comic-lora
++  added: 2026-12-09
++  source: hugging-face
++  status: to_review
++  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
