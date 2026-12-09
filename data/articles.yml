@@ -1,0 +1,20 @@
+# Articles scientifiques. Une entrée par article ; schéma : schema/entry.schema.json
+- id: artemis-2021
+  kind: article
+  title: "ArtEmis: Affective Language for Visual Art"
+  year: 2021
+  authors: [Panos Achlioptas, Maks Ovsjanikov, Kilichbek Haydarov, Mohamed Elhoseiny, Leonidas Guibas]
+  venue: CVPR 2021
+  summary: >-
+    Jeu de données et modèles qui associent des œuvres d'art à des réactions
+    émotionnelles et à leurs explications en langue naturelle.
+  tasks: [affective-analysis, image-captioning]
+  heritage_types: [artworks]
+  modalities: [image, text]
+  links:
+    arxiv: "2101.07396"
+    paper: https://openaccess.thecvf.com/content/CVPR2021/html/Achlioptas_ArtEmis_Affective_Language_for_Visual_Art_CVPR_2021_paper.html
+  related: [artemis-dataset]
+  added: 2026-12-09
+  source: manual
+  status: validated

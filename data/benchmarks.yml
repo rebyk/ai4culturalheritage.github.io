@@ -1,0 +1,18 @@
+# Benchmarks et challenges. La clé « benchmark » (métriques, classement) est obligatoire.
+- id: imet-2019-challenge
+  kind: benchmark
+  title: iMet Collection 2019 (FGVC6)
+  year: 2019
+  summary: Challenge de classification multi-étiquettes fine sur les collections du Met.
+  tasks: [classification]
+  heritage_types: [museum-objects, artworks]
+  modalities: [image]
+  links:
+    arxiv: "1906.00901"
+  benchmark:
+    metrics: [F2]
+  related: [imet-2019]
+  added: 2026-12-09
+  source: manual
+  status: to_review
+  notes: Vérifier la métrique officielle et ajouter le lien du classement et les meilleurs scores.

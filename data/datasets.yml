@@ -1,0 +1,36 @@
+# Jeux de données. Les détails propres aux datasets vont sous la clé « dataset ».
+- id: artemis-dataset
+  kind: dataset
+  title: ArtEmis
+  year: 2021
+  summary: Annotations émotionnelles et explications textuelles sur des œuvres issues de WikiArt.
+  tasks: [affective-analysis, image-captioning]
+  heritage_types: [artworks]
+  modalities: [image, text]
+  links:
+    arxiv: "2101.07396"
+  related: [artemis-2021]
+  added: 2026-12-09
+  source: manual
+  status: to_review
+  notes: Compléter le lien de téléchargement, la taille et la licence.
+
+- id: imet-2019
+  kind: dataset
+  title: The iMet Collection 2019 Challenge Dataset
+  year: 2019
+  summary: >-
+    Images d'objets du Metropolitan Museum of Art annotées par des attributs
+    fins (culture, medium, sujet), publiées pour le challenge FGVC6.
+  tasks: [classification]
+  heritage_types: [museum-objects, artworks]
+  modalities: [image]
+  links:
+    arxiv: "1906.00901"
+    paper: https://research.google/pubs/the-imet-collection-2019-challenge-dataset
+  dataset:
+    institutions: [The Metropolitan Museum of Art]
+  related: [imet-2019-challenge]
+  added: 2026-12-09
+  source: manual
+  status: validated

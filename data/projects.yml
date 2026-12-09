@@ -1,0 +1,21 @@
+# Projets de recherche, d'infrastructure ou institutionnels.
+# Les détails propres aux projets vont sous la clé « project ».
+- id: time-machine-csa
+  kind: project
+  title: Time Machine (action de coordination et de soutien H2020)
+  year: 2019
+  summary: >-
+    Projet européen préparant une infrastructure de numérisation et d'analyse à
+    grande échelle des archives et du patrimoine européens, avec l'IA au centre.
+  tasks: [ocr-htr, information-extraction, 3d-reconstruction]
+  heritage_types: [archives, built-heritage, maps]
+  modalities: [multimodal]
+  links:
+    website: https://cordis.europa.eu/project/id/820323
+  project:
+    period: 2019-2020
+    funding: Horizon 2020 (CORDIS 820323)
+  added: 2026-12-09
+  source: manual
+  status: to_review
+  notes: Vérifier la période exacte et lister les institutions partenaires.
