@@ -1,0 +1,57 @@
+# Vocabulaire contrôlé partagé par toutes les entrées de data/*.yml.
+# Ajouter une valeur ici avant de l'utiliser dans une entrée.
+
+tasks:
+  - classification
+  - object-detection
+  - segmentation
+  - ocr-htr                 # OCR et reconnaissance d'écriture manuscrite
+  - layout-analysis
+  - image-captioning
+  - retrieval
+  - 3d-reconstruction
+  - restoration             # restauration, colorisation, inpainting
+  - dating-attribution      # datation, attribution d'auteur ou d'atelier
+  - named-entity-recognition
+  - information-extraction
+  - translation-transcription
+  - metadata-enrichment
+  - affective-analysis
+  - generation
+
+heritage_types:
+  - artworks                # peinture, dessin, estampe
+  - manuscripts
+  - printed-documents
+  - archives
+  - photographs
+  - maps
+  - museum-objects
+  - archaeology
+  - built-heritage          # architecture, monuments, sites
+  - audiovisual
+  - intangible              # patrimoine immatériel, musique, langues
+
+modalities:
+  - image
+  - text
+  - 3d
+  - audio
+  - video
+  - multimodal
+  - metadata
+
+sources:                    # d'où vient l'entrée
+  - manual
+  - arxiv
+  - openalex
+  - semantic-scholar
+  - papers-with-code
+  - hugging-face
+  - zenodo
+  - cordis
+
+statuses:
+  - to_review               # ajouté automatiquement, pas encore vérifié
+  - validated
+  - rejected

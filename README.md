@@ -29,10 +29,40 @@ Welcome to **Deep Learning for Cultural Heritage**, a platform dedicated to expl
 
 ```
 .
-├── index.html      # Main HTML file
-├── styles.css      # Styling for the website
-├── README.md       # Project overview
-└── assets/         # Images and additional resources
+├── index.html                 # Page du site (statique pour l'instant)
+├── styles.css                 # Feuille de style (pas encore chargée par index.html)
+├── data/                      # Base de l'état de l'art, une liste YAML par type
+│   ├── articles.yml
+│   ├── methods.yml
+│   ├── datasets.yml
+│   ├── benchmarks.yml
+│   └── projects.yml
+├── schema/
+│   ├── entry.schema.json      # Schéma JSON commun à toutes les entrées
+│   └── vocabulary.yml         # Valeurs autorisées : tâches, types de patrimoine, modalités…
+├── scripts/
+│   ├── validate.py            # Vérifie data/ contre le schéma et le vocabulaire
+│   └── requirements.txt
+└── .github/workflows/
+    └── validate-data.yml      # Lance la validation à chaque push ou PR touchant data/
+```
+
+## Données de l'état de l'art
+
+Chaque entrée (article, méthode, dataset, benchmark ou projet) suit le même schéma :
+`id`, `kind`, `title`, `year`, `tasks`, `heritage_types`, `links`, `added`, `source`, `status`,
+plus des champs optionnels (`authors`, `venue`, `summary`, `modalities`, `related`…) et un bloc
+propre à son type (`dataset`, `benchmark`, `method` ou `project`).
+
+- `status: to_review` marque une entrée ajoutée automatiquement ou à compléter ; `validated` une entrée vérifiée.
+- `related` relie les entrées entre elles (un article, son dataset et le benchmark associé).
+- Pour ajouter une tâche ou un type de patrimoine, l'ajouter d'abord à `schema/vocabulary.yml`.
+
+Valider localement :
+
+```bash
+pip install -r scripts/requirements.txt
+python scripts/validate.py
 ```
 
 ## Contributing
