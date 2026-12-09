@@ -44,9 +44,9 @@ relevance:
     - cultural heritage
     - heritage
     - museum
-    - gallery
-    - archive
-    - archiv
+    - archives
+    - archival
+    - national archive
     - library collection
     - manuscript
     - historical document
@@ -92,6 +92,8 @@ relevance:
     - ocr
     - htr
     - handwritten text recognition
+    - ground truth
+    - training data
     - self-supervised
     - foundation model
     - embedding
@@ -101,35 +103,35 @@ relevance:
 # Une entrée sans aucune tâche ou sans aucun type de patrimoine reconnu est
 # écartée (le schéma les rend obligatoires).
 tasks:
-  classification: [classification, classifier, categoriz, recognition of style, style recognition]
+  classification: [classification, classifier, categoriz, style recognition]
   object-detection: [object detection, yolo, faster r-cnn, detr]
-  segmentation: [segmentation, semantic segmentation, instance segmentation, u-net]
-  ocr-htr: [ocr, optical character recognition, htr, handwritten text recognition, handwriting recognition, text recognition, transcription of handwrit]
-  layout-analysis: [layout analysis, layout, document analysis, baseline detection, line detection, page segmentation]
-  image-captioning: [captioning, caption, image description]
-  retrieval: [retrieval, search engine, similarity search, image search, re-identification]
-  3d-reconstruction: [3d reconstruction, photogrammetry, point cloud, nerf, gaussian splatting, mesh, structure from motion, digital twin, hbim]
-  restoration: [restoration, inpainting, colorization, colourization, denoising, virtual unwrapping, super-resolution, reconstruction of damaged]
-  dating-attribution: [dating, attribution, authorship, writer identification, provenance, artist identification]
-  named-entity-recognition: [named entity, ner, entity recognition, entity linking]
-  information-extraction: [information extraction, knowledge graph, relation extraction, structured data extraction, table extraction]
-  translation-transcription: [translation, transliteration, normalization of historical]
-  metadata-enrichment: [metadata, cataloguing, cataloging, annotation, iconclass, linked data, subject indexing]
+  segmentation: [segmentation, u-net]
+  ocr-htr: [ocr, optical character recognition, htr, handwritten text recognition, handwriting recognition, text recognition, transkribus]
+  layout-analysis: [layout analysis, document layout, page layout, baseline detection, text line detection, page segmentation, reading order]
+  image-captioning: [captioning, image caption, image description]
+  retrieval: [retrieval, search engine, similarity search, image search, re-identification, question answering, rag]
+  3d-reconstruction: [3d reconstruction, photogrammetry, point cloud, nerf, gaussian splatting, 3d model, structure from motion, digital twin, hbim]
+  restoration: [restoration, inpainting, colorization, colourization, denoising, virtual unwrapping, super-resolution, damage]
+  dating-attribution: [dating of, automatic dating, date estimation, authorship, writer identification, scribe identification, artist identification, artist attribution, attribution of, provenance]
+  named-entity-recognition: [named entity, ner, entity recognition, entity linking, entity extraction]
+  information-extraction: [information extraction, knowledge graph, relation extraction, structured extraction, table extraction]
+  translation-transcription: [machine translation, transliteration, normalization of historical, post-correction]
+  metadata-enrichment: [metadata, cataloguing, cataloging, iconclass, linked data, subject indexing, wikidata]
   affective-analysis: [emotion, affective, sentiment, aesthetic]
-  generation: [generation, generative, text-to-image, diffusion, style transfer, synthesis, gan]
+  generation: [image generation, text generation, text-to-image, diffusion model, style transfer, gan, lora, generated images]
 
 heritage_types:
-  artworks: [artwork, painting, fine art, art histor, drawing, print, artist, wikiart, iconograph]
-  manuscripts: [manuscript, handwritten, handwriting, medieval, codex, palaeograph, paleograph, papyr, charter]
-  printed-documents: [printed, newspaper, early modern book, incunabul, historical book, historical text, historical document]
-  archives: [archive, archiv, archival record, parish register, census]
+  artworks: [artwork, painting, fine art, art histor, visual art, sculpture, artist, wikiart, iconograph]
+  manuscripts: [manuscript, handwritten, handwriting, medieval, codex, palaeograph, paleograph, papyr, charter, scribe]
+  printed-documents: [printed, newspaper, early modern book, incunabul, historical book, historical print, historical text, historical document]
+  archives: [archives, archival, census, parish register, civil register, notarial]
   photographs: [photograph, historical photo, photo collection, glass plate]
-  maps: [map, cartograph, cadastr]
-  museum-objects: [museum, collection object, artefact, artifact, ceramic, pottery, coin, numismat, textile]
-  archaeology: [archaeolog, archeolog, excavation, epigraph, inscription, cuneiform, rock art, lidar]
-  built-heritage: [built heritage, architecture, architectural, building, monument, historic site, hbim, facade]
-  audiovisual: [audiovisual, film, video archive, broadcast, sound archive]
-  intangible: [intangible, folk, music, dance, endangered language, oral histor, traditional]
+  maps: [historical map, historic map, old map, map collection, cartograph, cadastr]
+  museum-objects: [museum object, museum artifact, museum artefact, museum collection, cultural artifact, cultural artefact, ceramic, pottery, porcelain, coin, numismat, textile, specimen]
+  archaeology: [archaeolog, archeolog, excavation, epigraph, inscription, cuneiform, oracle bone, rock art, ancient language, ancient script]
+  built-heritage: [built heritage, architectural heritage, historic architecture, heritage building, historic building, historical building, monument, temple, church, cathedral, facade, hbim, historic site]
+  audiovisual: [audiovisual, film archive, video archive, broadcast, sound archive, film heritage]
+  intangible: [intangible, folk, music, dance, opera, endangered language, oral histor, traditional craft, traditional music]
 
 modalities:
   image: [image, visual, photograph, painting, vision, scan]

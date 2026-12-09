@@ -481,11 +481,17 @@ def main() -> int:
     raw: list[dict] = []
     for source in wanted:
         stats[source] = {"résultats": 0}
+        failures = 0
         for query_key, fetch in SOURCES[source]:
             for q in cfg[query_key]:
+                if failures >= 2:  # source saturée ou en panne : on n'insiste pas
+                    errors.append(f"{source} « {q} » : non interrogée après deux échecs consécutifs")
+                    continue
                 try:
                     got = [c for c in fetch(q, since, cfg) if c]
+                    failures = 0
                 except Exception as exc:  # une source en panne ne bloque pas les autres
+                    failures += 1
                     errors.append(f"{source} « {q} » : {type(exc).__name__}: {exc}")
                     continue
                 stats[source]["résultats"] += len(got)
