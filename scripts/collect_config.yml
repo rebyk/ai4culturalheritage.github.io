@@ -1,0 +1,147 @@
+# Réglages de la collecte automatique (scripts/collect.py).
+# Tout se règle ici : requêtes envoyées aux sources, filtre de pertinence et
+# règles de classification vers schema/vocabulary.yml.
+# Les mots-clés sont cherchés dans le titre + résumé, en minuscules, en début
+# de mot (« archiv » trouve archive, archives, archival).
+
+# Requêtes plein texte envoyées aux sources (une requête = un appel par source).
+queries:
+  - cultural heritage deep learning
+  - cultural heritage artificial intelligence
+  - digital humanities machine learning
+  - museum collections computer vision
+  - artwork deep learning
+  - historical documents handwritten text recognition
+  - historical manuscripts deep learning
+  - archaeology deep learning
+  - heritage buildings point cloud deep learning
+  - historical maps deep learning
+  - historical newspapers OCR
+
+# Recherches sur le Hub Hugging Face (datasets et modèles). Le Hub cherche dans
+# le nom du dépôt, d'où des mots courts plutôt que des phrases.
+hf_search:
+  - heritage
+  - museum
+  - manuscript
+  - artwork
+  - archaeolog
+  - historical
+  - htr
+  - painting
+  - newspaper
+  - medieval
+
+# Nombre maximal de résultats demandés par requête et par source.
+per_query: 25
+# Nombre maximal de nouvelles entrées ajoutées par source et par exécution,
+# pour garder la relecture faisable.
+max_new_per_source: 25
+
+# Filtre de pertinence : il faut au moins un terme de chaque liste.
+relevance:
+  heritage:
+    - cultural heritage
+    - heritage
+    - museum
+    - gallery
+    - archive
+    - archiv
+    - library collection
+    - manuscript
+    - historical document
+    - historical newspaper
+    - historical map
+    - historic map
+    - incunabul
+    - artwork
+    - painting
+    - fine art
+    - art histor
+    - archaeolog
+    - archeolog
+    - epigraph
+    - inscription
+    - papyr
+    - cuneiform
+    - palaeograph
+    - paleograph
+    - monument
+    - built heritage
+    - historic building
+    - digital humanities
+    - glam
+    - patrimoine
+  ai:
+    - deep learning
+    - machine learning
+    - neural
+    - artificial intelligence
+    - transformer
+    - convolutional
+    - cnn
+    - large language model
+    - llm
+    - vision-language
+    - vision language
+    - diffusion model
+    - generative
+    - computer vision
+    - natural language processing
+    - nlp
+    - ocr
+    - htr
+    - handwritten text recognition
+    - self-supervised
+    - foundation model
+    - embedding
+    - clip
+
+# Classification : valeur du vocabulaire -> mots-clés qui la déclenchent.
+# Une entrée sans aucune tâche ou sans aucun type de patrimoine reconnu est
+# écartée (le schéma les rend obligatoires).
+tasks:
+  classification: [classification, classifier, categoriz, recognition of style, style recognition]
+  object-detection: [object detection, yolo, faster r-cnn, detr]
+  segmentation: [segmentation, semantic segmentation, instance segmentation, u-net]
+  ocr-htr: [ocr, optical character recognition, htr, handwritten text recognition, handwriting recognition, text recognition, transcription of handwrit]
+  layout-analysis: [layout analysis, layout, document analysis, baseline detection, line detection, page segmentation]
+  image-captioning: [captioning, caption, image description]
+  retrieval: [retrieval, search engine, similarity search, image search, re-identification]
+  3d-reconstruction: [3d reconstruction, photogrammetry, point cloud, nerf, gaussian splatting, mesh, structure from motion, digital twin, hbim]
+  restoration: [restoration, inpainting, colorization, colourization, denoising, virtual unwrapping, super-resolution, reconstruction of damaged]
+  dating-attribution: [dating, attribution, authorship, writer identification, provenance, artist identification]
+  named-entity-recognition: [named entity, ner, entity recognition, entity linking]
+  information-extraction: [information extraction, knowledge graph, relation extraction, structured data extraction, table extraction]
+  translation-transcription: [translation, transliteration, normalization of historical]
+  metadata-enrichment: [metadata, cataloguing, cataloging, annotation, iconclass, linked data, subject indexing]
+  affective-analysis: [emotion, affective, sentiment, aesthetic]
+  generation: [generation, generative, text-to-image, diffusion, style transfer, synthesis, gan]
+
+heritage_types:
+  artworks: [artwork, painting, fine art, art histor, drawing, print, artist, wikiart, iconograph]
+  manuscripts: [manuscript, handwritten, handwriting, medieval, codex, palaeograph, paleograph, papyr, charter]
+  printed-documents: [printed, newspaper, early modern book, incunabul, historical book, historical text, historical document]
+  archives: [archive, archiv, archival record, parish register, census]
+  photographs: [photograph, historical photo, photo collection, glass plate]
+  maps: [map, cartograph, cadastr]
+  museum-objects: [museum, collection object, artefact, artifact, ceramic, pottery, coin, numismat, textile]
+  archaeology: [archaeolog, archeolog, excavation, epigraph, inscription, cuneiform, rock art, lidar]
+  built-heritage: [built heritage, architecture, architectural, building, monument, historic site, hbim, facade]
+  audiovisual: [audiovisual, film, video archive, broadcast, sound archive]
+  intangible: [intangible, folk, music, dance, endangered language, oral histor, traditional]
+
+modalities:
+  image: [image, visual, photograph, painting, vision, scan]
+  text: [text, ocr, htr, language model, nlp, transcription, document]
+  3d: [3d, point cloud, mesh, photogrammetry, lidar]
+  audio: [audio, speech, music, sound]
+  video: [video, film]
+  multimodal: [multimodal, multi-modal, vision-language, vision language, clip]
+  metadata: [metadata, linked data, knowledge graph]
+
+# Indices dans le titre qu'un article présente un dataset ou un benchmark :
+# l'entrée reste dans articles.yml, avec une note pour créer l'entrée liée.
+hints:
+  dataset: [dataset, corpus, data set, collection of]
+  benchmark: [benchmark, challenge, shared task, competition, leaderboard]

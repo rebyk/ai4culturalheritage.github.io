@@ -1,0 +1,88 @@
+name: Collecte hebdomadaire
+
+# Interroge les sources ouvertes, ajoute les nouveautés en « to_review » dans
+# data/*.yml et ouvre (ou met à jour) une PR à relire.
+# Prérequis : Settings > Actions > General > Workflow permissions >
+# « Allow GitHub Actions to create and approve pull requests » coché.
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # chaque lundi à 6 h UTC
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Fenêtre de recherche en jours"
+        default: "8"
+      sources:
+        description: "Sources (séparées par des virgules)"
+        default: "arxiv,openalex,semantic-scholar,hugging-face,zenodo"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      BRANCH: collecte/auto
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/requirements.txt
+      # Si la PR de la semaine précédente n'est pas encore fusionnée, on repart de
+      # sa branche : les nouveautés s'y ajoutent au lieu d'écraser ce qui attend.
+      - name: Reprendre la branche de collecte
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            git fetch origin "$BRANCH"
+            git checkout -B "$BRANCH" FETCH_HEAD
+            git merge --no-edit origin/${{ github.event.repository.default_branch }}
+          else
+            git checkout -B "$BRANCH"
+          fi
+      - name: Collecter
+        env:
+          # Facultatifs : quotas plus élevés si ces secrets existent.
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+          DAYS: ${{ inputs.days || '8' }}
+          SOURCES: ${{ inputs.sources || 'arxiv,openalex,semantic-scholar,hugging-face,zenodo' }}
+        run: >-
+          python scripts/collect.py --days "$DAYS" --sources "$SOURCES"
+          --report "$RUNNER_TEMP/rapport.md"
+      # Les PR ouvertes avec GITHUB_TOKEN ne déclenchent pas les autres workflows :
+      # la validation tourne donc ici, avant de pousser.
+      - name: Valider
+        run: python scripts/validate.py
+      - name: Pousser et ouvrir ou compléter la PR
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Rien de nouveau cette semaine."
+            exit 0
+          fi
+          today=$(date -u +%F)
+          git add data/*.yml
+          git commit -m "Collecte automatique du $today"
+          git push origin "HEAD:$BRANCH"
+          repo="${{ github.repository }}"
+          base="${{ github.event.repository.default_branch }}"
+          pr=$(gh api "repos/$repo/pulls?state=open&head=${{ github.repository_owner }}:$BRANCH" --jq '.[0].number // empty')
+          if [ -z "$pr" ]; then
+            gh api "repos/$repo/pulls" -f title="Collecte automatique : entrées à relire" \
+              -f head="$BRANCH" -f base="$base" -F body=@"$RUNNER_TEMP/rapport.md"
+          else
+            gh api "repos/$repo/issues/$pr/comments" -F body=@"$RUNNER_TEMP/rapport.md"
+          fi
