@@ -1,0 +1,18 @@
+---
+title: "Jeux de données"
+description: "Corpus annotés pour entraîner et évaluer des modèles sur des données patrimoniales."
+toc: false
+listing:
+  contents: "datasets/*.qmd"
+  type: table
+  sort: "annee desc"
+  fields: [annee, title, author, categories, statut]
+  field-display-names:
+    annee: "Année"
+    title: "Titre"
+    author: "Auteurs"
+    categories: "Thèmes"
+    statut: "Statut"
+  categories: true
+  page-size: 50
+---

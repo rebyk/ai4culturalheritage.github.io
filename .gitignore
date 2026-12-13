@@ -1,0 +1,9 @@
+_site/
+.quarto/
+_generated/
+/etat-de-l-art/*/
+__pycache__/
+.ipynb_checkpoints/
+
+/.quarto/
+**/*.quarto_ipynb

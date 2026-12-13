@@ -1,0 +1,54 @@
+---
+title: "IA et patrimoine culturel"
+subtitle: "Un état de l'art ouvert de l'intelligence artificielle appliquée au patrimoine"
+toc: false
+listing:
+  id: derniers-ajouts
+  contents: "etat-de-l-art/*/*.qmd"
+  type: table
+  sort: "ajoute desc"
+  max-items: 10
+  fields: [ajoute, type-entree, title, annee, statut]
+  field-display-names:
+    ajoute: "Ajouté le"
+    type-entree: "Type"
+    title: "Titre"
+    annee: "Année"
+    statut: "Statut"
+  sort-ui: false
+  filter-ui: false
+---
+
+Ce site recense les **articles, méthodes, jeux de données, benchmarks et projets**
+qui appliquent l'intelligence artificielle au patrimoine culturel : œuvres d'art,
+manuscrits, archives, photographies, objets de musée, patrimoine bâti et immatériel.
+Il propose aussi un **glossaire**, des **tutoriels** et des **notebooks Jupyter** pour
+passer à la pratique.
+
+La base est mise à jour **chaque semaine** : une collecte automatique interroge
+arXiv, OpenAlex, Hugging Face et Zenodo, puis chaque nouveauté est relue avant
+d'être publiée.
+
+::: {.chiffres}
+{{< include _generated/chiffres.md >}}
+:::
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-4}
+### [État de l'art](etat-de-l-art/index.qmd)
+Toutes les fiches, filtrables par tâche et par type de patrimoine.
+:::
+::: {.g-col-12 .g-col-md-4}
+### [Glossaire](glossaire.qmd)
+Les notions d'IA et de patrimoine expliquées simplement.
+:::
+::: {.g-col-12 .g-col-md-4}
+### [Tutoriels et notebooks](tutoriels/index.qmd)
+Des pas-à-pas et des notebooks à ouvrir dans Colab.
+:::
+:::
+
+## Derniers ajouts
+
+::: {#derniers-ajouts}
+:::

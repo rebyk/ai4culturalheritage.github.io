@@ -1,0 +1,18 @@
+---
+title: "Articles"
+description: "Publications scientifiques sur l'IA appliquée au patrimoine culturel."
+toc: false
+listing:
+  contents: "articles/*.qmd"
+  type: table
+  sort: "annee desc"
+  fields: [annee, title, author, categories, statut]
+  field-display-names:
+    annee: "Année"
+    title: "Titre"
+    author: "Auteurs"
+    categories: "Thèmes"
+    statut: "Statut"
+  categories: true
+  page-size: 50
+---

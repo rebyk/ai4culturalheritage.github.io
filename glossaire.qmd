@@ -1,0 +1,11 @@
+---
+title: "Glossaire"
+description: "Les notions d'intelligence artificielle et de patrimoine utilisées sur ce site."
+---
+
+Les termes sont classés par ordre alphabétique. Les tâches, types de patrimoine
+et modalités qui servent à classer les fiches de l'[état de l'art](etat-de-l-art/index.qmd)
+y sont tous définis. Pour proposer un terme, modifiez
+[`data/glossary.yml`](https://github.com/rebyk/ai4culturalheritage.github.io/blob/main/data/glossary.yml).
+
+{{< include _generated/glossaire.md >}}

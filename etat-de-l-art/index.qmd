@@ -1,0 +1,29 @@
+---
+title: "État de l'art"
+description: "Articles, méthodes, jeux de données, benchmarks et projets en IA pour le patrimoine culturel."
+toc: false
+listing:
+  contents: "*/*.qmd"
+  type: table
+  sort: "annee desc"
+  fields: [annee, type-entree, title, categories, statut]
+  field-display-names:
+    annee: "Année"
+    type-entree: "Type"
+    title: "Titre"
+    categories: "Thèmes"
+    statut: "Statut"
+  categories: true
+  page-size: 50
+---
+
+Chaque fiche décrit un article, une méthode, un jeu de données, un benchmark ou un
+projet, avec ses liens et les entrées associées. Les catégories, à droite,
+filtrent par **tâche** (OCR et HTR, classification…) et par **type de patrimoine**
+(manuscrits, œuvres d'art…) ; leurs définitions sont dans le [glossaire](../glossaire.qmd).
+
+Parcourir par type : [articles](articles.qmd) · [méthodes](methodes.qmd) ·
+[jeux de données](datasets.qmd) · [benchmarks](benchmarks.qmd) · [projets](projets.qmd).
+
+Les fiches marquées **À relire** ont été ajoutées par la collecte automatique ou
+restent à compléter.

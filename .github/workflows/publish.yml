@@ -1,0 +1,51 @@
+name: Publier le site
+
+# Construit le site Quarto à partir de data/ et des pages .qmd / .ipynb,
+# puis le publie sur GitHub Pages à chaque modification de main.
+# Sur une PR, construit seulement le site pour vérifier qu'il n'y a pas d'erreur.
+# Prérequis : Settings > Pages > Build and deployment > Source = « GitHub Actions ».
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/requirements.txt
+      - name: Générer les fiches et le glossaire depuis data/
+        run: python scripts/build_site.py
+      - uses: quarto-dev/quarto-actions/setup@v2
+      # Les notebooks ne sont pas exécutés : leurs sorties enregistrées sont affichées.
+      - name: Construire le site
+        run: quarto render
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
