@@ -1,0 +1,70 @@
+project:
+  type: website
+  output-dir: _site
+  # Les fiches, le glossaire et les chiffres sont générés depuis data/*.yml par
+  # scripts/build_site.py, à lancer AVANT quarto render ou quarto preview
+  # (Quarto liste les pages avant tout script pre-render).
+  render:
+    - "*.qmd"
+    - "etat-de-l-art/**/*.qmd"
+    - "tutoriels/*.qmd"
+    - "notebooks/*.qmd"
+    - "notebooks/*.ipynb"
+  resources:
+    - "data/*.yml"
+    - "schema/*"
+
+lang: fr
+
+website:
+  title: "IA et patrimoine culturel"
+  description: "État de l'art, glossaire, tutoriels et notebooks sur l'intelligence artificielle appliquée au patrimoine culturel."
+  site-url: https://rebyk.github.io/ai4culturalheritage.github.io/
+  repo-url: https://github.com/rebyk/ai4culturalheritage.github.io
+  repo-actions: [source, issue]
+  page-navigation: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    left:
+      - text: Accueil
+        href: index.qmd
+      - text: État de l'art
+        menu:
+          - text: Vue d'ensemble
+            href: etat-de-l-art/index.qmd
+          - text: "---"
+          - etat-de-l-art/articles.qmd
+          - etat-de-l-art/methodes.qmd
+          - etat-de-l-art/datasets.qmd
+          - etat-de-l-art/benchmarks.qmd
+          - etat-de-l-art/projets.qmd
+      - glossaire.qmd
+      - text: Tutoriels
+        href: tutoriels/index.qmd
+      - text: Notebooks
+        href: notebooks/index.qmd
+      - a-propos.qmd
+    right:
+      - icon: github
+        href: https://github.com/rebyk/ai4culturalheritage.github.io
+        aria-label: Dépôt GitHub
+  page-footer:
+    left: "IA et patrimoine culturel : état de l'art ouvert, mis à jour chaque semaine."
+    right: "Construit avec [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-title: Sur cette page
+    smooth-scroll: true
+
+# Les notebooks ne sont jamais exécutés pendant la construction du site :
+# on affiche les sorties enregistrées dans les .ipynb (exécutés en local).
+execute:
+  enabled: false

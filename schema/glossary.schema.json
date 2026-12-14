@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rebyk.github.io/ai4culturalheritage.github.io/schema/glossary.schema.json",
+  "title": "Terme du glossaire IA et patrimoine culturel",
+  "description": "Schéma des entrées de data/glossary.yml. Les renvois see_also et les valeurs vocab sont vérifiés par scripts/validate.py.",
+  "type": "object",
+  "required": ["id", "term", "definition"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "Identifiant unique, en kebab-case, sert d'ancre sur la page du glossaire."},
+    "term": {"type": "string", "minLength": 1, "description": "Terme en français, tel qu'affiché."},
+    "en": {"type": "string", "description": "Équivalent anglais."},
+    "definition": {"type": "string", "minLength": 10},
+    "vocab": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^(tasks|heritage_types|modalities):[a-z0-9-]+$"},
+      "description": "Valeurs de schema/vocabulary.yml dont ce terme est le libellé, sous la forme champ:valeur."
+    },
+    "see_also": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "website": {"type": "string", "format": "uri"},
+        "wikidata": {"type": "string", "pattern": "^Q\\d+$"}
+      }
+    }
+  },
+  "additionalProperties": false
+}

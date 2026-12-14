@@ -1,0 +1,396 @@
+# Glossaire du site. Une entrée par terme ; schéma : schema/glossary.schema.json
+# « vocab » relie un terme à une valeur de schema/vocabulary.yml : le terme sert
+# alors de libellé à cette valeur partout sur le site (catégories, filtres).
+# Chaque valeur de tasks, heritage_types et modalities doit avoir son terme.
+
+# --- Tâches ---------------------------------------------------------------
+- id: classification
+  term: Classification
+  en: Classification
+  vocab: [tasks:classification]
+  definition: >-
+    Attribuer une ou plusieurs étiquettes à un document ou à une image entière :
+    style, école, technique, type d'objet, période.
+  see_also: [detection-objets, apprentissage-supervise]
+
+- id: detection-objets
+  term: Détection d'objets
+  en: Object detection
+  vocab: [tasks:object-detection]
+  definition: >-
+    Localiser par des boîtes englobantes et nommer les éléments présents dans
+    une image : personnages, attributs iconographiques, sceaux, ornements.
+  see_also: [segmentation]
+
+- id: segmentation
+  term: Segmentation
+  en: Segmentation
+  vocab: [tasks:segmentation]
+  definition: >-
+    Délimiter au pixel près des régions d'une image (sémantique : par classe ;
+    d'instance : objet par objet). Sert par exemple à isoler une lacune sur une
+    peinture ou les zones de texte d'une page.
+  see_also: [detection-objets, analyse-mise-en-page]
+
+- id: ocr-htr
+  term: OCR et HTR
+  en: OCR / Handwritten Text Recognition
+  vocab: [tasks:ocr-htr]
+  definition: >-
+    Reconnaissance optique de caractères (OCR) pour les imprimés et
+    reconnaissance d'écriture manuscrite (HTR) : transformer l'image d'un texte
+    en texte exploitable. Étape clé de la numérisation des archives.
+  see_also: [analyse-mise-en-page, transcription-traduction]
+
+- id: analyse-mise-en-page
+  term: Analyse de mise en page
+  en: Layout analysis
+  vocab: [tasks:layout-analysis]
+  definition: >-
+    Repérer la structure d'une page (blocs de texte, lignes, colonnes,
+    illustrations, notes marginales) avant ou pendant la reconnaissance du texte.
+  see_also: [ocr-htr, segmentation]
+
+- id: legendage
+  term: Légendage d'images
+  en: Image captioning
+  vocab: [tasks:image-captioning]
+  definition: >-
+    Produire automatiquement une description en langue naturelle d'une image,
+    par exemple pour décrire une œuvre ou une photographie ancienne.
+  see_also: [modele-vision-langage]
+
+- id: recherche-information
+  term: Recherche d'information
+  en: Retrieval
+  vocab: [tasks:retrieval]
+  definition: >-
+    Retrouver dans une collection les documents ou images les plus proches d'une
+    requête (texte ou image) : recherche par similarité, de copies, de motifs.
+  see_also: [plongement]
+
+- id: reconstruction-3d
+  term: Reconstruction 3D
+  en: 3D reconstruction
+  vocab: [tasks:3d-reconstruction]
+  definition: >-
+    Restituer la forme en trois dimensions d'un objet, d'un bâtiment ou d'un
+    site à partir de photographies, de relevés laser ou de plans anciens.
+  see_also: [photogrammetrie, modalite-3d]
+
+- id: restauration
+  term: Restauration numérique
+  en: Digital restoration
+  vocab: [tasks:restoration]
+  definition: >-
+    Corriger ou compléter numériquement un document dégradé : débruitage,
+    colorisation, comblement de lacunes (inpainting), super-résolution.
+  see_also: [generation]
+
+- id: datation-attribution
+  term: Datation et attribution
+  en: Dating and attribution
+  vocab: [tasks:dating-attribution]
+  definition: >-
+    Estimer la date d'un objet ou d'un document, ou l'attribuer à un auteur, un
+    atelier ou une main (scribe, graveur, peintre).
+  see_also: [classification]
+
+- id: reconnaissance-entites-nommees
+  term: Reconnaissance d'entités nommées
+  en: Named entity recognition (NER)
+  vocab: [tasks:named-entity-recognition]
+  definition: >-
+    Repérer dans un texte les noms de personnes, de lieux, d'organisations ou
+    les dates, souvent dans des textes anciens bruités par l'OCR.
+  see_also: [extraction-information, ocr-htr]
+
+- id: extraction-information
+  term: Extraction d'information
+  en: Information extraction
+  vocab: [tasks:information-extraction]
+  definition: >-
+    Transformer un texte en données structurées : relations entre entités,
+    événements, champs d'un registre ou d'un inventaire.
+  see_also: [reconnaissance-entites-nommees, enrichissement-metadonnees]
+
+- id: transcription-traduction
+  term: Transcription et traduction
+  en: Transcription and translation
+  vocab: [tasks:translation-transcription]
+  definition: >-
+    Normaliser, transcrire ou traduire des textes anciens ou en langues peu
+    dotées, y compris la transcription de sources audio.
+  see_also: [ocr-htr]
+
+- id: enrichissement-metadonnees
+  term: Enrichissement de métadonnées
+  en: Metadata enrichment
+  vocab: [tasks:metadata-enrichment]
+  definition: >-
+    Compléter ou corriger automatiquement les notices des collections :
+    indexation par mots-clés, liage à des référentiels (Wikidata, thésaurus).
+  see_also: [extraction-information, iiif]
+
+- id: analyse-affective
+  term: Analyse affective
+  en: Affective analysis
+  vocab: [tasks:affective-analysis]
+  definition: >-
+    Étudier les émotions qu'une œuvre suscite ou représente, à partir
+    d'annotations de spectateurs ou de modèles entraînés sur ces annotations.
+  see_also: [legendage]
+
+- id: generation
+  term: Génération
+  en: Generation
+  vocab: [tasks:generation]
+  definition: >-
+    Produire de nouveaux contenus (images, textes, modèles 3D) avec des modèles
+    génératifs, par exemple pour des reconstitutions ou de la médiation.
+  see_also: [modele-diffusion, grand-modele-langage]
+
+# --- Types de patrimoine -------------------------------------------------
+- id: oeuvres-art
+  term: Œuvres d'art
+  en: Artworks
+  vocab: [heritage_types:artworks]
+  definition: Peintures, dessins, estampes et autres œuvres d'art graphique.
+
+- id: manuscrits
+  term: Manuscrits
+  en: Manuscripts
+  vocab: [heritage_types:manuscripts]
+  definition: Documents écrits à la main, médiévaux ou modernes, enluminés ou non.
+  see_also: [ocr-htr]
+
+- id: imprimes
+  term: Imprimés
+  en: Printed documents
+  vocab: [heritage_types:printed-documents]
+  definition: Livres anciens, journaux, périodiques et autres documents imprimés.
+
+- id: archives
+  term: Archives
+  en: Archives
+  vocab: [heritage_types:archives]
+  definition: >-
+    Documents produits par une administration, une entreprise ou une personne
+    dans son activité : registres, actes, correspondances.
+
+- id: photographies
+  term: Photographies
+  en: Photographs
+  vocab: [heritage_types:photographs]
+  definition: Fonds photographiques, négatifs, plaques de verre, cartes postales.
+
+- id: cartes
+  term: Cartes et plans
+  en: Maps
+  vocab: [heritage_types:maps]
+  definition: Cartes anciennes, plans cadastraux, plans d'architecture.
+
+- id: objets-musee
+  term: Objets de musée
+  en: Museum objects
+  vocab: [heritage_types:museum-objects]
+  definition: Objets conservés dans les collections muséales (arts décoratifs, ethnographie, sciences).
+
+- id: archeologie
+  term: Archéologie
+  en: Archaeology
+  vocab: [heritage_types:archaeology]
+  definition: Sites, fouilles, mobilier archéologique, céramique, épigraphie.
+
+- id: patrimoine-bati
+  term: Patrimoine bâti
+  en: Built heritage
+  vocab: [heritage_types:built-heritage]
+  definition: Architecture, monuments historiques, sites et paysages urbains.
+  see_also: [reconstruction-3d]
+
+- id: audiovisuel
+  term: Audiovisuel
+  en: Audiovisual heritage
+  vocab: [heritage_types:audiovisual]
+  definition: Films, archives télévisuelles et radiophoniques, enregistrements sonores.
+
+- id: patrimoine-immateriel
+  term: Patrimoine immatériel
+  en: Intangible heritage
+  vocab: [heritage_types:intangible]
+  definition: >-
+    Pratiques, savoir-faire, musiques, danses et langues transmises de
+    génération en génération (au sens de la convention UNESCO de 2003).
+
+# --- Modalités -----------------------------------------------------------
+- id: modalite-image
+  term: Image
+  en: Image
+  vocab: [modalities:image]
+  definition: Données sous forme d'images 2D (numérisations, photographies).
+
+- id: modalite-texte
+  term: Texte
+  en: Text
+  vocab: [modalities:text]
+  definition: Données textuelles (transcriptions, notices, articles).
+
+- id: modalite-3d
+  term: 3D
+  en: 3D
+  vocab: [modalities:3d]
+  definition: Nuages de points, maillages, modèles volumiques.
+  see_also: [reconstruction-3d, photogrammetrie]
+
+- id: modalite-audio
+  term: Audio
+  en: Audio
+  vocab: [modalities:audio]
+  definition: Enregistrements sonores, musique, témoignages oraux.
+
+- id: modalite-video
+  term: Vidéo
+  en: Video
+  vocab: [modalities:video]
+  definition: Films et séquences vidéo.
+
+- id: multimodal
+  term: Multimodal
+  en: Multimodal
+  vocab: [modalities:multimodal]
+  definition: >-
+    Qui combine plusieurs modalités, par exemple image et texte pour décrire ou
+    rechercher une œuvre.
+  see_also: [modele-vision-langage]
+
+- id: modalite-metadonnees
+  term: Métadonnées
+  en: Metadata
+  vocab: [modalities:metadata]
+  definition: Données décrivant les objets (notices de catalogue, inventaires, référentiels).
+  see_also: [enrichissement-metadonnees]
+
+# --- Notions générales ---------------------------------------------------
+- id: apprentissage-profond
+  term: Apprentissage profond
+  en: Deep learning
+  definition: >-
+    Famille de méthodes d'apprentissage automatique fondées sur des réseaux de
+    neurones à nombreuses couches, qui apprennent leurs représentations
+    directement à partir des données.
+  see_also: [reseau-convolutif, transformer]
+
+- id: apprentissage-supervise
+  term: Apprentissage supervisé
+  en: Supervised learning
+  definition: >-
+    Entraîner un modèle à partir d'exemples annotés (une image et son étiquette).
+    Coûteux en patrimoine, où les annotations demandent une expertise.
+  see_also: [apprentissage-par-transfert, zero-shot]
+
+- id: apprentissage-par-transfert
+  term: Apprentissage par transfert
+  en: Transfer learning / fine-tuning
+  definition: >-
+    Réutiliser un modèle pré-entraîné sur de grandes données génériques et
+    l'ajuster (fine-tuning) sur un petit corpus patrimonial.
+  see_also: [modele-fondation]
+
+- id: reseau-convolutif
+  term: Réseau convolutif (CNN)
+  en: Convolutional neural network
+  definition: >-
+    Architecture de réseau de neurones adaptée aux images, longtemps la
+    référence en classification et en détection.
+  see_also: [transformer]
+
+- id: transformer
+  term: Transformer
+  en: Transformer
+  definition: >-
+    Architecture fondée sur le mécanisme d'attention, à la base des grands
+    modèles de langage et des modèles de vision récents (ViT).
+  see_also: [grand-modele-langage, modele-vision-langage]
+
+- id: modele-fondation
+  term: Modèle de fondation
+  en: Foundation model
+  definition: >-
+    Grand modèle pré-entraîné sur des données massives et réutilisable pour de
+    nombreuses tâches, avec ou sans ajustement.
+  see_also: [grand-modele-langage, modele-vision-langage, apprentissage-par-transfert]
+
+- id: grand-modele-langage
+  term: Grand modèle de langage (LLM)
+  en: Large language model
+  definition: >-
+    Modèle de fondation entraîné sur du texte, capable de comprendre et de
+    produire du langage ; utilisé pour l'extraction, la correction d'OCR ou la
+    rédaction de notices.
+  see_also: [transformer]
+
+- id: modele-vision-langage
+  term: Modèle vision-langage (VLM)
+  en: Vision-language model
+  definition: >-
+    Modèle qui relie images et textes (ex. CLIP), pour légender, rechercher ou
+    répondre à des questions sur des images.
+  see_also: [multimodal, plongement]
+
+- id: modele-diffusion
+  term: Modèle de diffusion
+  en: Diffusion model
+  definition: >-
+    Modèle génératif qui produit une image en débruitant progressivement un
+    bruit aléatoire ; utilisé en génération et en restauration.
+  see_also: [generation, restauration]
+
+- id: plongement
+  term: Plongement (embedding)
+  en: Embedding
+  definition: >-
+    Représentation d'un objet (image, texte) par un vecteur numérique, telle que
+    des objets semblables ont des vecteurs proches.
+  see_also: [recherche-information]
+
+- id: zero-shot
+  term: Zero-shot / few-shot
+  en: Zero-shot / few-shot learning
+  definition: >-
+    Utiliser un modèle sur une tâche sans exemple annoté (zero-shot) ou avec
+    quelques exemples seulement (few-shot).
+  see_also: [modele-fondation]
+
+- id: jeu-de-donnees
+  term: Jeu de données (dataset)
+  en: Dataset
+  definition: >-
+    Corpus de données, souvent annoté, servant à entraîner ou évaluer des
+    modèles.
+  see_also: [benchmark]
+
+- id: benchmark
+  term: Benchmark
+  en: Benchmark
+  definition: >-
+    Protocole d'évaluation commun (données de test, métriques, classement) qui
+    permet de comparer des méthodes entre elles.
+  see_also: [jeu-de-donnees]
+
+- id: iiif
+  term: IIIF
+  en: International Image Interoperability Framework
+  definition: >-
+    Ensemble de standards ouverts pour diffuser et annoter les images
+    patrimoniales, adopté par de nombreuses bibliothèques et musées.
+  links:
+    website: https://iiif.io
+
+- id: photogrammetrie
+  term: Photogrammétrie
+  en: Photogrammetry
+  definition: >-
+    Technique de reconstruction 3D à partir de nombreuses photographies prises
+    sous différents angles.
+  see_also: [reconstruction-3d]

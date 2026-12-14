@@ -1,0 +1,86 @@
+---
+title: "Contribuer à la base de l'état de l'art"
+description: "Ajouter une fiche, relire la collecte de la semaine et proposer un terme de glossaire."
+order: 1
+---
+
+Toutes les pages de l'état de l'art sont produites à partir des fichiers YAML du
+dossier `data/`. Contribuer, c'est donc modifier ces fichiers par une demande de
+fusion (pull request) sur GitHub.
+
+## Ajouter une fiche
+
+Chaque type d'entrée a son fichier : `articles.yml`, `methods.yml`,
+`datasets.yml`, `benchmarks.yml` et `projects.yml`. Une entrée ressemble à ceci :
+
+```yaml
+- id: artemis-2021                 # identifiant unique, en minuscules et tirets
+  kind: article
+  title: "ArtEmis: Affective Language for Visual Art"
+  year: 2021
+  authors: [Panos Achlioptas, Maks Ovsjanikov]
+  venue: CVPR 2021
+  summary: Une à trois phrases qui résument l'apport.
+  tasks: [affective-analysis, image-captioning]
+  heritage_types: [artworks]
+  modalities: [image, text]
+  links:
+    arxiv: "2101.07396"
+  related: [artemis-dataset]       # ids d'autres fiches liées
+  added: 2026-12-09
+  source: manual
+  status: validated
+```
+
+Les valeurs de `tasks`, `heritage_types` et `modalities` viennent du
+vocabulaire contrôlé (`schema/vocabulary.yml`) ; leurs définitions sont dans le
+[glossaire](../glossaire.qmd). Les jeux de données, benchmarks, méthodes et
+projets ont en plus un bloc qui leur est propre (`dataset`, `benchmark`,
+`method`, `project`) décrit dans `schema/entry.schema.json`.
+
+Avant d'envoyer la modification, vérifiez-la :
+
+```bash
+pip install -r scripts/requirements.txt
+python scripts/validate.py
+```
+
+La même vérification tourne automatiquement sur chaque demande de fusion.
+
+## Relire la collecte de la semaine
+
+Chaque lundi, la collecte automatique ouvre une demande de fusion depuis la
+branche `collecte/auto`. Pour chaque nouvelle entrée (`status: to_review`) :
+
+- si elle est pertinente, corrigez le classement et le résumé, puis passez-la en
+  `status: validated` ;
+- sinon, passez-la en `status: rejected` : elle ne sera plus proposée et
+  n'apparaît pas sur le site.
+
+Une fois la demande fusionnée, le site est reconstruit tout seul.
+
+## Proposer un terme de glossaire
+
+Ajoutez une entrée à `data/glossary.yml` :
+
+```yaml
+- id: photogrammetrie
+  term: Photogrammétrie
+  en: Photogrammetry
+  definition: >-
+    Technique de reconstruction 3D à partir de nombreuses photographies.
+  see_also: [reconstruction-3d]
+```
+
+Si vous ajoutez une valeur au vocabulaire contrôlé, ajoutez aussi le terme qui la
+définit, avec `vocab: [tasks:nouvelle-valeur]` : la validation l'exige, car ce
+terme sert de libellé sur le site.
+
+## Voir le site en local
+
+Installez [Quarto](https://quarto.org/docs/get-started/), puis :
+
+```bash
+pip install -r scripts/requirements.txt
+quarto preview
+```

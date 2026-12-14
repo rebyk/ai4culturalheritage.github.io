@@ -1,0 +1,29 @@
+---
+title: "À propos"
+---
+
+## Le projet
+
+Ce site rassemble un état de l'art ouvert de l'intelligence artificielle
+appliquée au patrimoine culturel, pour les chercheurs, les professionnels des
+musées, bibliothèques et archives, et les étudiants.
+
+## Comment la base est construite
+
+Toutes les fiches viennent des fichiers YAML du dossier
+[`data/`](https://github.com/rebyk/ai4culturalheritage.github.io/tree/main/data)
+du dépôt, qui suivent un schéma commun et un vocabulaire contrôlé.
+
+1. **Collecte automatique** : chaque lundi, un script interroge arXiv, OpenAlex,
+   Hugging Face et Zenodo, garde les résultats qui portent à la fois sur l'IA et
+   sur le patrimoine, et les classe par tâche et par type de patrimoine.
+2. **Relecture** : les nouveautés arrivent dans une demande de fusion (pull
+   request). Elles apparaissent sur le site avec la mention **À relire**
+   jusqu'à ce qu'elles soient vérifiées, ou sont écartées.
+3. **Publication** : le site est reconstruit à chaque modification de la base.
+
+## Contribuer
+
+Pour signaler un oubli ou une erreur, ouvrez un
+[ticket](https://github.com/rebyk/ai4culturalheritage.github.io/issues) ou
+suivez le tutoriel [Contribuer à la base](tutoriels/contribuer-a-la-base.qmd).

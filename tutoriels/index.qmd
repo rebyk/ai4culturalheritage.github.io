@@ -1,0 +1,13 @@
+---
+title: "Tutoriels"
+description: "Des pas-à-pas pour comprendre, utiliser et enrichir les méthodes d'IA appliquées au patrimoine."
+toc: false
+listing:
+  contents: "*.qmd"
+  type: default
+  sort: "order"
+  fields: [title, description, reading-time]
+---
+
+Les tutoriels pratiques avec du code sont aussi disponibles sous forme de
+[notebooks Jupyter](../notebooks/index.qmd), à ouvrir directement dans Google Colab.

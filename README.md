@@ -1,55 +1,73 @@
-# Deep Learning for Cultural Heritage
+# IA et patrimoine culturel
 
-Welcome to **Deep Learning for Cultural Heritage**, a platform dedicated to exploring how cutting-edge computer vision techniques can be applied to cultural heritage preservation and analysis. This project showcases:
+Site d'état de l'art ouvert sur l'intelligence artificielle appliquée au patrimoine culturel :
+fiches d'articles, méthodes, jeux de données, benchmarks et projets, glossaire, tutoriels et
+notebooks Jupyter. Publié sur <https://rebyk.github.io/ai4culturalheritage.github.io/>.
 
-- **Key Definitions and Glossary**: Understand fundamental concepts like object detection, segmentation, and OCR.
-- **State-of-the-Art Papers**: Explore research and breakthroughs in the field.
-- **Tutorials**: Learn through hands-on guides and code notebooks.
-- **Resources**: Access curated datasets, tools, and repositories.
+Le site est construit avec [Quarto](https://quarto.org) à partir des données YAML de `data/`,
+mises à jour chaque semaine par une collecte automatique relue avant fusion.
 
-## Features
-
-- **Interactive and Informative Website**: A clean and responsive design built with HTML and CSS.
-- **Comprehensive Content**: Includes glossaries, tutorials, and research reviews.
-- **Open Source**: Contributions are welcome!
-
-## Installation
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/<username>/<repository-name>.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd <repository-name>
-   ```
-3. Open `index.html` in your browser or deploy using GitHub Pages.
-
-## Folder Structure
+## Organisation
 
 ```
 .
-├── index.html                 # Page du site (statique pour l'instant)
-├── styles.css                 # Feuille de style (pas encore chargée par index.html)
+├── _quarto.yml                # Configuration du site (menus, thème, recherche)
+├── index.qmd                  # Accueil : chiffres clés et derniers ajouts
+├── etat-de-l-art/             # Pages de liste par type (les fiches y sont générées)
+├── glossaire.qmd              # Page du glossaire (contenu généré depuis data/glossary.yml)
+├── tutoriels/                 # Tutoriels rédigés en .qmd
+├── notebooks/                 # Notebooks Jupyter, publiés avec leurs sorties
+├── a-propos.qmd
+├── styles.css
 ├── data/                      # Base de l'état de l'art, une liste YAML par type
-│   ├── articles.yml
-│   ├── methods.yml
-│   ├── datasets.yml
-│   ├── benchmarks.yml
-│   └── projects.yml
+│   ├── articles.yml, methods.yml, datasets.yml, benchmarks.yml, projects.yml
+│   └── glossary.yml           # Glossaire ; libellés français du vocabulaire contrôlé
 ├── schema/
 │   ├── entry.schema.json      # Schéma JSON commun à toutes les entrées
+│   ├── glossary.schema.json   # Schéma des termes du glossaire
 │   └── vocabulary.yml         # Valeurs autorisées : tâches, types de patrimoine, modalités…
 ├── scripts/
-│   ├── validate.py            # Vérifie data/ contre le schéma et le vocabulaire
+│   ├── validate.py            # Vérifie data/ contre les schémas et le vocabulaire
+│   ├── build_site.py          # Génère les fiches, le glossaire et les chiffres pour Quarto
 │   ├── collect.py             # Collecte automatique des nouveautés (sources ouvertes)
 │   ├── collect_config.yml     # Requêtes, filtre de pertinence et règles de classement
 │   └── requirements.txt
-├── tests/                     # Tests hors ligne de la collecte
+├── tests/                     # Tests hors ligne (collecte, génération du site)
 └── .github/workflows/
     ├── validate-data.yml      # Validation + tests à chaque push ou PR touchant data/ ou scripts/
-    └── collect.yml            # Collecte hebdomadaire qui ouvre une PR à relire
+    ├── collect.yml            # Collecte hebdomadaire qui ouvre une PR à relire
+    └── publish.yml            # Construction du site et publication sur GitHub Pages
 ```
+
+## Le site
+
+`scripts/build_site.py` lit `data/*.yml` et écrit, dans des fichiers ignorés par git :
+
+- une fiche par entrée dans `etat-de-l-art/<type>/<id>.qmd` (les entrées `rejected` sont exclues,
+  les entrées `to_review` portent un avertissement « À relire ») ;
+- le corps du glossaire (`_generated/glossaire.md`) et les chiffres de l'accueil (`_generated/chiffres.md`).
+
+Les pages de liste (`etat-de-l-art/*.qmd`, accueil) utilisent les *listings* de Quarto : tableaux
+triables, filtre texte et catégories par tâche et type de patrimoine. Les catégories et les liens
+du vocabulaire contrôlé affichent le terme français du glossaire (clé `vocab` de `glossary.yml`) ;
+la validation exige un terme pour chaque valeur de `tasks`, `heritage_types` et `modalities`.
+
+Voir le site en local (après avoir [installé Quarto](https://quarto.org/docs/get-started/)) :
+
+```bash
+pip install -r scripts/requirements.txt
+python scripts/build_site.py   # à relancer après chaque modification de data/
+quarto preview
+```
+
+**Notebooks** : ils ne sont pas exécutés pendant la construction du site ; Quarto affiche les
+sorties enregistrées dans le `.ipynb`. Exécutez donc un notebook en local (ou dans Colab) et
+enregistrez-le avec ses sorties avant de le committer. Ajoutez en tête une cellule *Raw* avec
+`title` et `description` (front matter YAML) et le bouton « Ouvrir dans Colab ».
+
+**Publication** : le workflow `publish.yml` construit le site à chaque push sur `main` (dont la
+fusion des PR de collecte) et le publie sur GitHub Pages ; sur une PR, il vérifie seulement que le
+site se construit. Prérequis : Settings > Pages > Build and deployment > Source = « GitHub Actions ».
 
 ## Données de l'état de l'art
 
@@ -61,6 +79,8 @@ propre à son type (`dataset`, `benchmark`, `method` ou `project`).
 - `status: to_review` marque une entrée ajoutée automatiquement ou à compléter ; `validated` une entrée vérifiée.
 - `related` relie les entrées entre elles (un article, son dataset et le benchmark associé).
 - Pour ajouter une tâche ou un type de patrimoine, l'ajouter d'abord à `schema/vocabulary.yml`.
+
+Le glossaire (`data/glossary.yml`) est validé lui aussi.
 
 Valider localement :
 
@@ -89,33 +109,8 @@ Relire une PR de collecte : corriger chaque entrée puis la passer en `validated
 - Prérequis : Settings > Actions > General > « Allow GitHub Actions to create and approve pull requests ».
 - Papers with Code a fermé en juillet 2025 ; ses pages renvoient vers Hugging Face, déjà interrogé.
 
-## Contributing
+## Contribuer
 
-We welcome contributions! If you have tutorials, resources, or insights to share, feel free to:
-
-1. Fork the repository.
-2. Create a new branch:
-   ```bash
-   git checkout -b feature-new-content
-   ```
-3. Commit your changes:
-   ```bash
-   git commit -m "Add new tutorial on [topic]"
-   ```
-4. Push to the branch:
-   ```bash
-   git push origin feature-new-content
-   ```
-5. Submit a pull request.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
-## Contact
-
-For questions or suggestions, please don't.
-
----
-
-Thank you for visiting **Deep Learning for Cultural Heritage**! Together, let's preserve and explore the world's cultural treasures.
+Le tutoriel [Contribuer à la base](tutoriels/contribuer-a-la-base.qmd) explique comment ajouter une
+fiche, relire une PR de collecte ou proposer un terme de glossaire. Toute modification passe par une
+pull request, validée automatiquement.

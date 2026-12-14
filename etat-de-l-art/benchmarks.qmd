@@ -1,0 +1,18 @@
+---
+title: "Benchmarks"
+description: "Protocoles d'évaluation, challenges et classements."
+toc: false
+listing:
+  contents: "benchmarks/*.qmd"
+  type: table
+  sort: "annee desc"
+  fields: [annee, title, author, categories, statut]
+  field-display-names:
+    annee: "Année"
+    title: "Titre"
+    author: "Auteurs"
+    categories: "Thèmes"
+    statut: "Statut"
+  categories: true
+  page-size: 50
+---

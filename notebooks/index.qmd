@@ -1,0 +1,14 @@
+---
+title: "Notebooks"
+description: "Des notebooks Jupyter à lire ici ou à exécuter dans Google Colab."
+toc: false
+listing:
+  contents: "*.ipynb"
+  type: default
+  sort: "title"
+  fields: [title, description]
+---
+
+Chaque notebook s'affiche ici avec ses résultats. Le bouton **Ouvrir dans Colab**,
+en haut de chaque notebook, permet de l'exécuter et de le modifier dans son
+navigateur, sans rien installer.
