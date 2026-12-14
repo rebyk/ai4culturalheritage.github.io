@@ -18,3 +18,366 @@
   added: 2026-12-09
   source: manual
   status: validated
+
+- id: archaeorestore-3d-archaeological-restoration-text-guided-2026
+  kind: article
+  title: 'ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation'
+  year: 2026
+  authors: [Yiming Du, Xuqin Wang, Yang Bai, Tao Wu, Zihao Zhu, Jianfei LI, Riccardo Marin, Gitta Kutyniok,
+    David Rügamer]
+  venue: arXiv
+  summary: Digital restoration of archaeological artifacts is important for cultural heritage preservation.
+    However, under multi-type degradation, reconstructing fine texture and complete 3D geometry while
+    preserving the intact surface remains challenging.
+  tasks: [restoration]
+  heritage_types: [archaeology]
+  modalities: [image, text, 3d, video]
+  links:
+    arxiv: '2612.18421'
+  added: 2026-12-14
+  source: arxiv
+  status: to_review
+  notes: Ajouté automatiquement depuis arxiv. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: classification-persian-miniature-painting-schools-vision-2027
+  kind: article
+  title: Classification of Persian Miniature Painting Schools Using a Vision Transformer and Transfer
+    Learning
+  year: 2027
+  authors: [Darya Seifi Zarei, HamidReza Shahdoosti]
+  venue: Power, Control and Data Processing Systems
+  summary: The automated attribution of historical paintings to their school of origin is a long-standing
+    challenge at the intersection of computer vision and art history. This challenge is especially acute
+    for non-Western art traditions, such as Persian miniature painting, for which digitized and labelled
+    image corpora remain comparatively small.
+  tasks: [classification, dating-attribution]
+  heritage_types: [artworks, intangible]
+  modalities: [image]
+  links:
+    doi: 10.30511/pcdp.2026.2095440.1101
+    paper: https://doi.org/10.30511/pcdp.2026.2095440.1101
+  added: 2026-12-14
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
+    d'origine, à reformuler. Vérifier le classement.
+
+- id: governing-ai-enabled-cultural-heritage-protection-2026
+  kind: article
+  title: 'Governing AI-Enabled Cultural Heritage Protection in China: Cultural Data, Authenticity, and
+    a Risk-Based Framework'
+  year: 2026
+  authors: [Li Yongxin]
+  venue: PhilPapers (PhilPapers Foundation)
+  summary: Artificial intelligence is increasingly used to document, classify, monitor, reconstruct, and
+    communicate cultural heritage. In China, these uses are governed not by a single heritage-AI statute
+    but by overlapping rules on cultural relics, intangible cultural heritage, data security, personal
+    information, copyright, generative AI services, and synthetic-content labeling.
+  tasks: [dating-attribution]
+  heritage_types: [intangible]
+  modalities: [image, text]
+  links:
+    doi: 10.17613/91paj-r3s73
+    paper: https://philpapers.org/rec/LIGACZ
+  added: 2026-12-14
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
+    d'origine, à reformuler. Vérifier le classement.
+
+- id: near-duplicate-leakage-fine-art-classification-2026
+  kind: article
+  title: 'Near-duplicate Leakage in Fine-art Classification: A Leakage-controlled Evaluation Protocol
+    and Multi-Seed Benchmark with Perceptual Hash Deduplication'
+  year: 2026
+  authors: [Haitham Qutaiba Ghadhban]
+  venue: International journal of intelligent engineering and systems
+  summary: Random splits of fine-art datasets that contain near-duplicate images inflate accuracy estimates,
+    and ensemble stacking protocols rarely document whether meta-classifier training is free from leakage.
+    We propose and apply a fully documented, leakage-controlled evaluation protocol to the Best Artworks
+    of All Time dataset.
+  tasks: [classification]
+  heritage_types: [artworks]
+  modalities: [image, text]
+  links:
+    doi: 10.22266/ijies2026.1231.71
+    paper: https://doi.org/10.22266/ijies2026.1231.71
+  added: 2026-12-14
+  source: openalex
+  status: to_review
+  notes: 'Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
+    d''origine, à reformuler. Vérifier le classement. Semble présenter un benchmark : créer l''entrée
+    dans benchmarks.yml et la relier.'
+
+- id: computational-methods-historical-manuscript-analysis-cultural-2026
+  kind: article
+  title: Computational Methods for Historical Manuscript Analysis and Cultural Heritage Preservation
+  year: 2026
+  authors: [Nodira Radjabova, Anvar Tursunov, Kamilla Karimova, Salimjon Evatov, Oynisa Muxammadiyeva,
+    Oxunjon Bobokulov, Akhmedova Mushtariy Farkhod kizi]
+  venue: Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
+  summary: Historical documents provide a fragile and invaluable source of knowledge for human civilization,
+    but their physical condition, writing system diversity, and sheer number hinder the process of transcription,
+    classification, and conservation of such documents by philologists and archivists. In this research
+    paper, a new computational approach to the problem of analyzing historical documents is…
+  tasks: [classification, segmentation, ocr-htr]
+  heritage_types: [manuscripts, printed-documents]
+  modalities: [image, text]
+  links:
+    doi: 10.58346/jowua.2026.i4.136
+    paper: https://doi.org/10.58346/jowua.2026.i4.136
+  added: 2026-12-14
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
+    d'origine, à reformuler. Vérifier le classement.
+
+- id: artificial-intelligence-based-secure-information-systems-2026
+  kind: article
+  title: Artificial Intelligence-Based Secure Information Systems for the Digital Preservation and Analysis
+    of Islamic Cultural Heritage
+  year: 2026
+  authors: [Lalikhon Mukhamedjanova, MALIKA BOTIR QIZI PULATOVA, Бекбаев Рауф Рустамович, Narzulla Juraev,
+    Ahmadjon Muhamadovich Mavlonov, Aldasheva Sayyoraxon To'lqinqovna, Shohista Niyozova, Shoira Amonturdiyeva]
+  venue: Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
+  summary: Manuscripts, architectural geometries, decorative artifacts, and historical archives documenting
+    Islamic cultural heritage need digital preservation to avoid physical damage and destruction. But,
+    centralized digital collections and open cultural databases can be compromised by hacking, unauthorized
+    tampering, misleading metadata, and commercial use without authorization.
+  tasks: [classification, restoration, metadata-enrichment]
+  heritage_types: [manuscripts, archives]
+  modalities: [image, text, metadata]
+  links:
+    doi: 10.58346/jowua.2026.i4.275
+    paper: https://doi.org/10.58346/jowua.2026.i4.275
+  added: 2026-12-14
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: machine-learning-computer-vision-secure-automated-2026
+  kind: article
+  title: Machine Learning and Computer Vision for Secure, Automated Classification of Historical Documents
+    and Cultural Heritage Collections
+  year: 2026
+  authors: [Umidbek M. Abdalov, Flora Kuluyeva, Farangiz Sadullayeva, Aleksey Gorin, Umida Elova, Iskandar
+      Khamraev, Baxrom Saidusmanov]
+  venue: Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
+  summary: In response to the rapid increase in the digitization of documents, unique books, and various
+    artifacts, databases that have become larger than one can handle through manual cataloging. Even though
+    humans engage in the activity of classification, this way of cataloging is still time-consuming, inconsistent
+    across different kinds of taxonomy, and exposed to unauthorized modifications of the…
+  tasks: [classification, restoration, metadata-enrichment]
+  heritage_types: [manuscripts, printed-documents]
+  modalities: [image, text, metadata]
+  links:
+    doi: 10.58346/jowua.2026.i4.277
+    paper: https://doi.org/10.58346/jowua.2026.i4.277
+  added: 2026-12-14
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
+    d'origine, à reformuler. Vérifier le classement.
+
+- id: visual-inference-systematic-misrecognition-isolated-early-2026
+  kind: article
+  title: Visual inference and systematic misrecognition of isolated early Chinese graphs by non-specialists
+  year: 2026
+  authors: [Yahui Yang, Yue Qi, Shihui Yang, Zihan Lin, Yan Zhou]
+  venue: npj Heritage Science
+  summary: We present an item-aligned study of how 120 non-specialists interpreted 60 isolated early Chinese
+    graphs, distinguishing exact-character identification, target-category selection, and recurring alternatives.
+    We linked 7200 responses with expert ratings, image measures, and predictions from ResNet-50, DINOv2
+    ViT-B/14, and CLIP ViT-B/32.
+  tasks: [retrieval]
+  heritage_types: [archaeology]
+  modalities: [image, text, multimodal]
+  links:
+    doi: 10.1038/s40494-026-03166-3
+    paper: https://doi.org/10.1038/s40494-026-03166-3
+  added: 2026-12-14
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: gan-reinforcement-learning-intangible-cultural-heritage-2026
+  kind: article
+  title: GAN and reinforcement learning for intangible cultural heritage brand innovation
+  year: 2026
+  authors: [Xue Xue, Yingbo Cui, Yanggi Kim]
+  venue: Scientific Reports
+  summary: This study proposes and validates an artificial intelligence-driven framework that integrates
+    the generative adversarial network (GAN) and reinforcement learning (RL) for brand innovation of intangible
+    cultural heritage (ICH). Based on the brand resonance theory, this framework uses a GAN with an enhanced
+    self-attention mechanism for the generation of cultural visual content.
+  tasks: [generation]
+  heritage_types: [intangible]
+  modalities: [image]
+  links:
+    doi: 10.1038/s41598-026-84057-2
+    paper: https://doi.org/10.1038/s41598-026-84057-2
+  added: 2026-12-14
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
+    d'origine, à reformuler. Vérifier le classement.
+
+- id: ai-based-educational-technologies-digital-philology-2026
+  kind: article
+  title: AI-Based Educational Technologies for Digital Philology and Cultural Heritage Preservation
+  year: 2026
+  authors: [Muhayyo Ruziyevna Mirzayeva, Muzaffar Abdumutalibovich Kurbanov, Gulnoza Shavkatova, Zarnigor
+      Abdullayeva, Babur Madiyarov, Surayyo Xamidova, Dilshoda Rakhmonova]
+  venue: Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
+  summary: There are many factors pushing digital philology and cultural heritage preservation, including
+    the fragile nature of historical manuscripts, the scarcity of well-trained philologists, and the lack
+    of scalability of current transcription and annotation methods. Current digitization pipelines focus
+    primarily on capturing images and performing OCR while failing to provide tools for interpretive…
+  tasks: [ocr-htr, metadata-enrichment]
+  heritage_types: [manuscripts, printed-documents, archaeology]
+  modalities: [image, text, metadata]
+  links:
+    doi: 10.58346/jowua.2026.i4.134
+    paper: https://doi.org/10.58346/jowua.2026.i4.134
+  added: 2026-12-14
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: artificial-intelligence-digital-humanities-approaches-islamic-2026
+  kind: article
+  title: Artificial Intelligence and Digital Humanities Approaches to Islamic Heritage and Historiographical
+    Source Studies
+  year: 2026
+  authors: [Абдисаттор Қосимов, Gularam Masharipova, Lochin Elimov, Jahongir Ergashev, Alisher Rajabov,
+    Kulboyeva Dilnoza Abdugufurovna, Nodiraxon Nishonova]
+  venue: Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
+  summary: The protection and interpretation of Islamic heritage documents have been difficult because
+    of their manuscript deterioration, complicated writing systems, semantic confusion, and fragmented
+    nature of archives. Existing historiographical methodologies have relied on human transcription and
+    analyses which limit scalability in analyzing vast collections of Arabic-Islamic manuscripts and chronicles.
+  tasks: [ocr-htr, named-entity-recognition, information-extraction]
+  heritage_types: [manuscripts, archives]
+  modalities: [image, text, metadata]
+  links:
+    doi: 10.58346/jowua.2026.i4.135
+    paper: https://doi.org/10.58346/jowua.2026.i4.135
+  added: 2026-12-14
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
+    d'origine, à reformuler. Vérifier le classement.
+
+- id: computational-hermeneutics-provenance-verification-ai-assisted-2026
+  kind: article
+  title: 'Computational Hermeneutics and Provenance Verification in AI-Assisted Archival Research: Methodological
+    Standards for Independent Scholars'
+  year: 2026
+  authors: [Sajid Khan]
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  summary: Artificial intelligence - spanning Handwritten Text Recognition (HTR) engines like Transkribus
+    and multimodal Large Language Models (LLMs) - is transforming how scholars access historical and medieval
+    manuscript collections. Yet automated transcription operates at the level of graphic form and risks
+    stripping documents of paleographic context, archival provenance, and interpretive transparency.
+  tasks: [ocr-htr, dating-attribution]
+  heritage_types: [manuscripts, archives, intangible]
+  modalities: [text, multimodal]
+  links:
+    doi: 10.5281/zenodo.25088428
+    paper: https://doi.org/10.5281/zenodo.25088428
+  added: 2026-12-14
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: named-entity-recognition-grounding-ukiyo-e-2026
+  kind: article
+  title: Named Entity Recognition and Grounding for Ukiyo-e Artworks
+  year: 2026
+  authors: [Bohao Wu, Akira Maeda]
+  venue: Information
+  summary: Ukiyo-e, a genre of Japanese art from the Edo period (1603–1868), consists mostly of woodblock
+    prints. The titles of ukiyo-e prints contain many historical named entities, and many of these entities
+    are also depicted in the print.
+  tasks: [named-entity-recognition]
+  heritage_types: [artworks]
+  modalities: [image, text, multimodal]
+  links:
+    doi: 10.3390/info17121274
+    paper: https://doi.org/10.3390/info17121274
+  added: 2026-12-14
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: augmented-reality-person-cultural-experiences-role-2026
+  kind: article
+  title: 'From augmented reality to in-person cultural experiences: the role of nostalgia in shaping offline
+    experience intention for intangible cultural heritage'
+  year: 2026
+  authors: [Liang Jin, Yuan-Hui Liang, Le Su]
+  venue: Scientific Reports
+  summary: Augmented reality (AR) offers new ways to present intangible cultural heritage (ICH), yet the
+    factors associated with users’ intentions to pursue related offline experiences remain insufficiently
+    understood. Drawing on the Hedonic Motivation System Adoption Model, the Expectation Confirmation
+    Model, and the Generic Learning Outcomes framework, this study develops a theoretically ordered model…
+  tasks: [affective-analysis]
+  heritage_types: [intangible]
+  links:
+    doi: 10.1038/s41598-026-74499-z
+    paper: https://www.semanticscholar.org/paper/55b68a39a1dc3b9f852baab9f23ab964b9bdd8e7
+  added: 2026-12-14
+  source: semantic-scholar
+  status: to_review
+  notes: Ajouté automatiquement depuis semantic-scholar (aussi trouvé via semantic-scholar). Résumé =
+    début du résumé d'origine, à reformuler. Vérifier le classement.
+
+- id: role-artificial-intelligence-enhancing-archival-cultural-2026
+  kind: article
+  title: 'The Role of Artificial Intelligence in Enhancing Archival and Cultural Heritage Preservation
+    in Libraries in Low- and Middle-Income Countries: A Systematic Review'
+  year: 2026
+  authors: [N. Mosha, P. Ngulube, Martha Lyaka]
+  venue: The Heritage
+  summary: Artificial intelligence (AI) is increasingly transforming archival and cultural heritage preservation
+    by improving the management, accessibility, and long-term sustainability of digital collections. This
+    review synthesizes the existing literature to examine how libraries utilize AI technologies in archival
+    and cultural heritage preservation.
+  tasks: [named-entity-recognition]
+  heritage_types: [archives]
+  links:
+    doi: 10.3390/heritage9120535
+    paper: https://www.semanticscholar.org/paper/e6bb160f13725946c09e8ae7c7eeb2d6f0d363ce
+  added: 2026-12-14
+  source: semantic-scholar
+  status: to_review
+  notes: Ajouté automatiquement depuis semantic-scholar (aussi trouvé via semantic-scholar). Résumé =
+    début du résumé d'origine, à reformuler. Vérifier le classement.
+
+- id: artificial-intelligence-creation-protestant-religious-visual-2026
+  kind: article
+  title: 'Artificial intelligence in the creation of Protestant religious visual content: Cultural and
+    ethical aspects'
+  year: 2026
+  authors: [I. Hutsul]
+  venue: Almanac "Culture and Contemporaneity"
+  summary: The aim of this article was to identify the cultural, art-historical and ethical characteristics
+    of the use of generative AI in the creation of Protestant religious visual content. The research was
+    conducted as a qualitative comparative analysis of selected case studies.
+  tasks: [affective-analysis]
+  heritage_types: [artworks, built-heritage]
+  modalities: [image, text, video, multimodal]
+  links:
+    doi: 10.63009/cac/2.2026.52
+    paper: https://www.semanticscholar.org/paper/61dc7fbd8fe38b93876b4aa70eff92d5434a9c63
+  added: 2026-12-14
+  source: semantic-scholar
+  status: to_review
+  notes: Ajouté automatiquement depuis semantic-scholar. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.

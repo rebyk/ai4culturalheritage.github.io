@@ -34,3 +34,70 @@
   added: 2026-12-09
   source: manual
   status: validated
+
+- id: manuscript-bench-2026
+  kind: dataset
+  title: Manuscript Bench
+  year: 2026
+  authors: [konstantinkozhin]
+  venue: Hugging Face Hub
+  summary: Manuscript Bench Historical Russian Text Line Detection · v1.0 Manuscript Bench is a benchmark
+    for finding text lines on scanned pages of historical Russian documents. Its first release covers
+    550 pages and 17,927 annotated lines from printed books and nineteenth-century archival reports.
+  tasks: [ocr-htr, layout-analysis]
+  heritage_types: [manuscripts, printed-documents, archives]
+  modalities: [image, text]
+  links:
+    data: https://huggingface.co/datasets/konstantinkozhin/Manuscript-Bench
+    website: https://huggingface.co/datasets/konstantinkozhin/Manuscript-Bench
+  license: mit
+  added: 2026-12-14
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.
+
+- id: layer-late-victorian-london-building-footprints-2026
+  kind: dataset
+  title: 'A Layer of Late Victorian London: The Building Footprints from the 1:1,056 Ordnance Survey Map
+    (1891-1896)'
+  year: 2026
+  authors: ['Petitpierre, Rémi', 'di Lenardo, Isabella', 'Hudson, Polly', 'Herold, Hendrik', 'McDonough,
+      Katherine', 'Hecht, Robert', 'Vaienti, Beatrice', 'Fleet, Christopher']
+  venue: Zenodo
+  summary: The dataset provides a large-scale vector layer of historical building footprints for the Greater
+    London area at the end of the 19th century. Version 1.1.2 updates the documentation and citation metadata.
+  tasks: [segmentation, metadata-enrichment]
+  heritage_types: [maps, built-heritage]
+  modalities: [image, text, metadata]
+  links:
+    doi: 10.5281/zenodo.25199855
+    data: https://zenodo.org/records/25199855
+  license: cc-by-4.0
+  added: 2026-12-14
+  source: zenodo
+  status: to_review
+  notes: Ajouté automatiquement depuis zenodo (aussi trouvé via zenodo). Résumé = début du résumé d'origine,
+    à reformuler. Vérifier le classement.
+
+- id: fourteen-or-forty-four-when-withhold-2026
+  kind: dataset
+  title: Fourteen or Forty-Four? When to Withhold a Reading in AI-Assisted Collation. Supplement S1
+  year: 2026
+  authors: ['Chu, Chen-Yu']
+  venue: Zenodo
+  summary: This supplement follows disputed readings in two Chinese printed witnesses to Qi zheng lüe
+    shu 奇症略述, held at the Bodleian Libraries under the shelfmarks Sinica 1784 and Sinica 2021. It preserves
+    a register of thirty-two editorial decisions concerning thirty-one passages.
+  tasks: [dating-attribution]
+  heritage_types: [printed-documents, archives]
+  modalities: [image, text]
+  links:
+    doi: 10.5281/zenodo.25193741
+    data: https://zenodo.org/records/25193741
+  license: cc-by-4.0
+  added: 2026-12-14
+  source: zenodo
+  status: to_review
+  notes: Ajouté automatiquement depuis zenodo (aussi trouvé via zenodo). Résumé = début du résumé d'origine,
+    à reformuler. Vérifier le classement.

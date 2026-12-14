@@ -1,4 +1,56 @@
 # Méthodes et modèles réutilisables (architectures, modèles pré-entraînés, pipelines).
 # Les détails propres aux méthodes vont sous la clé « method ».
 # Aucune entrée pour l'instant : la collecte automatique remplira ce fichier.
-[]
+
+- id: arabic-htr-small-2026
+  kind: method
+  title: arabic htr small
+  year: 2026
+  authors: [rakansuliman]
+  venue: Hugging Face Hub
+  tasks: [ocr-htr]
+  heritage_types: [manuscripts]
+  modalities: [text]
+  links:
+    code: https://huggingface.co/rakansuliman/arabic-htr-small
+    website: https://huggingface.co/rakansuliman/arabic-htr-small
+  added: 2026-12-14
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
+
+- id: diffu-nemotron-parse-htr-2026
+  kind: method
+  title: diffu nemotron parse htr
+  year: 2026
+  authors: [Gabriel]
+  venue: Hugging Face Hub
+  tasks: [ocr-htr]
+  heritage_types: [manuscripts, archives]
+  modalities: [image, text]
+  links:
+    code: https://huggingface.co/Gabriel/diffu-nemotron-parse-htr
+    website: https://huggingface.co/Gabriel/diffu-nemotron-parse-htr
+  license: other
+  added: 2026-12-14
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
+
+- id: mirage-2026
+  kind: method
+  title: mirage
+  year: 2026
+  authors: [ArchiveStudio]
+  venue: Hugging Face Hub
+  tasks: [classification, segmentation]
+  heritage_types: [archives]
+  modalities: [image, text]
+  links:
+    code: https://huggingface.co/ArchiveStudio/mirage
+    website: https://huggingface.co/ArchiveStudio/mirage
+  license: apache-2.0
+  added: 2026-12-14
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
