@@ -315,3 +315,69 @@
   status: to_review
   notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
     le classement.
+
+- id: augmented-reality-person-cultural-experiences-role-2026
+  kind: article
+  title: 'From augmented reality to in-person cultural experiences: the role of nostalgia in shaping offline
+    experience intention for intangible cultural heritage'
+  year: 2026
+  authors: [Liang Jin, Yuan-Hui Liang, Le Su]
+  venue: Scientific Reports
+  summary: Augmented reality (AR) offers new ways to present intangible cultural heritage (ICH), yet the
+    factors associated with users’ intentions to pursue related offline experiences remain insufficiently
+    understood. Drawing on the Hedonic Motivation System Adoption Model, the Expectation Confirmation
+    Model, and the Generic Learning Outcomes framework, this study develops a theoretically ordered model…
+  tasks: [affective-analysis]
+  heritage_types: [intangible]
+  links:
+    doi: 10.1038/s41598-026-74499-z
+    paper: https://www.semanticscholar.org/paper/55b68a39a1dc3b9f852baab9f23ab964b9bdd8e7
+  added: 2026-12-14
+  source: semantic-scholar
+  status: to_review
+  notes: Ajouté automatiquement depuis semantic-scholar (aussi trouvé via semantic-scholar). Résumé =
+    début du résumé d'origine, à reformuler. Vérifier le classement.
+
+- id: role-artificial-intelligence-enhancing-archival-cultural-2026
+  kind: article
+  title: 'The Role of Artificial Intelligence in Enhancing Archival and Cultural Heritage Preservation
+    in Libraries in Low- and Middle-Income Countries: A Systematic Review'
+  year: 2026
+  authors: [N. Mosha, P. Ngulube, Martha Lyaka]
+  venue: The Heritage
+  summary: Artificial intelligence (AI) is increasingly transforming archival and cultural heritage preservation
+    by improving the management, accessibility, and long-term sustainability of digital collections. This
+    review synthesizes the existing literature to examine how libraries utilize AI technologies in archival
+    and cultural heritage preservation.
+  tasks: [named-entity-recognition]
+  heritage_types: [archives]
+  links:
+    doi: 10.3390/heritage9120535
+    paper: https://www.semanticscholar.org/paper/e6bb160f13725946c09e8ae7c7eeb2d6f0d363ce
+  added: 2026-12-14
+  source: semantic-scholar
+  status: to_review
+  notes: Ajouté automatiquement depuis semantic-scholar (aussi trouvé via semantic-scholar). Résumé =
+    début du résumé d'origine, à reformuler. Vérifier le classement.
+
+- id: artificial-intelligence-creation-protestant-religious-visual-2026
+  kind: article
+  title: 'Artificial intelligence in the creation of Protestant religious visual content: Cultural and
+    ethical aspects'
+  year: 2026
+  authors: [I. Hutsul]
+  venue: Almanac "Culture and Contemporaneity"
+  summary: The aim of this article was to identify the cultural, art-historical and ethical characteristics
+    of the use of generative AI in the creation of Protestant religious visual content. The research was
+    conducted as a qualitative comparative analysis of selected case studies.
+  tasks: [affective-analysis]
+  heritage_types: [artworks, built-heritage]
+  modalities: [image, text, video, multimodal]
+  links:
+    doi: 10.63009/cac/2.2026.52
+    paper: https://www.semanticscholar.org/paper/61dc7fbd8fe38b93876b4aa70eff92d5434a9c63
+  added: 2026-12-14
+  source: semantic-scholar
+  status: to_review
+  notes: Ajouté automatiquement depuis semantic-scholar. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.
