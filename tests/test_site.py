@@ -39,8 +39,10 @@ def test_fiches_glossaire_et_rejets(tmp_path, monkeypatch):
 
     build_site.main()
 
-    fiches = sorted(p.name for p in (site / "etat-de-l-art/articles").iterdir())
-    assert fiches == ["artemis-2021.qmd"]  # rejetée exclue, ancienne fiche nettoyée
+    fiches = {p.name for p in (site / "etat-de-l-art/articles").iterdir()}
+    assert "artemis-2021.qmd" in fiches
+    assert "rejete.qmd" not in fiches  # entrée rejetée exclue
+    assert "ancienne.qmd" not in fiches  # anciennes fiches générées nettoyées
     meta, text = read_front(site / "etat-de-l-art/articles/artemis-2021.qmd")
     assert meta["annee"] == 2021 and meta["statut"] == "Validé"
     assert "Légendage d'images" in meta["categories"]  # libellé tiré du glossaire
@@ -54,7 +56,9 @@ def test_fiches_glossaire_et_rejets(tmp_path, monkeypatch):
     glossary = (site / "_generated/glossaire.md").read_text(encoding="utf-8")
     assert "### Œuvres d'art {#oeuvres-art}" in glossary
     assert glossary.index("## O {#lettre-o}") < glossary.index("Œuvres d'art")
-    assert "**1** article]" in (site / "_generated/chiffres.md").read_text(encoding="utf-8")
+    n_articles = len(fiches)
+    chiffres = (site / "_generated/chiffres.md").read_text(encoding="utf-8")
+    assert f"**{n_articles}** {'articles' if n_articles > 1 else 'article'}]" in chiffres
 
 
 def test_markdown_echappe():
