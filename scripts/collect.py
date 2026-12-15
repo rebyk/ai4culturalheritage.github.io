@@ -49,7 +49,7 @@ FILES = {
 USER_AGENT = "ai4culturalheritage-collector/1.0 (+https://github.com/rebyk/ai4culturalheritage.github.io)"
 ARXIV_ID = re.compile(r"^\d{4}\.\d{4,5}$")
 FIELD_ORDER = [
-    "id", "kind", "title", "year", "authors", "venue", "summary", "tasks",
+    "id", "kind", "title", "year", "authors", "affiliation", "venue", "summary", "tasks",
     "heritage_types", "modalities", "links", "license", "dataset", "method",
     "added", "source", "status", "notes",
 ]
@@ -143,7 +143,7 @@ def parse_date(value: str | None) -> dt.date | None:
 
 
 def candidate(kind, title, date, source, *, authors=None, venue=None, abstract="",
-              links=None, license=None, extra=None, tags=None) -> dict | None:
+              links=None, license=None, extra=None, tags=None, affiliation=None) -> dict | None:
     title = clean_text(title)
     if not title or date is None:
         return None
@@ -156,6 +156,7 @@ def candidate(kind, title, date, source, *, authors=None, venue=None, abstract="
         "kind": kind, "title": title, "year": date.year, "date": date, "source": source,
         "authors": [a for a in (authors or []) if a], "venue": venue, "abstract": clean_text(abstract),
         "links": links, "license": license, "extra": extra or {}, "tags": tags or [],
+        "affiliation": clean_text(affiliation) or None,
     }
 
 
@@ -205,12 +206,44 @@ def openalex_search(query: str, since: dt.date, cfg: dict) -> list[dict]:
         out.append(candidate(
             "article", w.get("title"), parse_date(w.get("publication_date")), "openalex",
             authors=[(a.get("author") or {}).get("display_name") for a in w.get("authorships", [])],
+            affiliation=first_affiliation(w.get("authorships")),
             venue=((loc.get("source") or {}).get("display_name")),
             abstract=" ".join(word for _, word in words),
             links={"doi": doi, "arxiv": arxiv_from_doi(doi),
                    "paper": landing if landing.startswith("http") else None},
         ))
     return out
+
+
+def first_affiliation(authorships: list | None) -> str | None:
+    """Affiliation principale du premier auteur d'une notice OpenAlex."""
+    if not authorships:
+        return None
+    first = authorships[0] or {}
+    institutions = [i.get("display_name") for i in first.get("institutions") or [] if i.get("display_name")]
+    if institutions:
+        return institutions[0]
+    raw = [r for r in first.get("raw_affiliation_strings") or [] if r]
+    return raw[0] if raw else None
+
+
+def openalex_affiliation(links: dict) -> str | None:
+    """Cherche dans OpenAlex l'affiliation du premier auteur d'une publication (par DOI ou arXiv)."""
+    doi = links.get("doi") or (f"10.48550/arxiv.{links['arxiv']}" if links.get("arxiv") else None)
+    if not doi:
+        return None
+    params = {"select": "authorships"}
+    if os.environ.get("OPENALEX_API_KEY"):
+        params["api_key"] = os.environ["OPENALEX_API_KEY"]
+    url = (f"https://api.openalex.org/works/doi:{urllib.parse.quote(doi.lower(), safe='/.')}?"
+           + urllib.parse.urlencode(params))
+    try:
+        work = get_json(url, pause=0.2)
+    except urllib.error.HTTPError as exc:
+        if exc.code == 404:  # publication inconnue d'OpenAlex
+            return None
+        raise
+    return first_affiliation(work.get("authorships"))
 
 
 def semantic_scholar_search(query: str, since: dt.date, cfg: dict) -> list[dict]:
@@ -304,6 +337,7 @@ def zenodo_search(query: str, since: dt.date, cfg: dict) -> list[dict]:
         out.append(candidate(
             "dataset", md.get("title"), date, "zenodo",
             authors=[c.get("name") for c in md.get("creators") or []],
+            affiliation=((md.get("creators") or [{}])[0] or {}).get("affiliation"),
             venue="Zenodo", abstract=md.get("description") or "",
             links={"doi": norm_doi(r.get("doi") or md.get("doi")),
                    "data": (r.get("links") or {}).get("self_html") or (r.get("links") or {}).get("html")},
@@ -365,6 +399,8 @@ def merge_batch(cands: list[dict]) -> list[dict]:
                 hit["links"].setdefault(k, v)
             if len(c["abstract"]) > len(hit["abstract"]):
                 hit["abstract"] = c["abstract"]
+            if not hit.get("affiliation"):
+                hit["affiliation"] = c.get("affiliation")
             if not hit.get("venue") or hit["venue"] == "arXiv":
                 hit["venue"] = c.get("venue") or hit.get("venue")
             hit.setdefault("also", []).append(c["source"])
@@ -414,7 +450,8 @@ def to_entry(c: dict, cls: dict, entry_id: str, today: dt.date) -> dict:
         notes.append("Semble présenter un benchmark : créer l'entrée dans benchmarks.yml et la relier.")
     entry = {
         "id": entry_id, "kind": c["kind"], "title": c["title"], "year": c["year"],
-        "authors": authors or None, "venue": c.get("venue") or None,
+        "authors": authors or None, "affiliation": c.get("affiliation") if authors else None,
+        "venue": c.get("venue") or None,
         "summary": short_summary(c["abstract"]) or None,
         "tasks": cls["tasks"], "heritage_types": cls["heritage_types"],
         "modalities": cls["modalities"] or None, "links": c["links"],
@@ -455,6 +492,59 @@ def append_entries(kind: str, entries: list[dict]) -> None:
     for e in entries:
         text += "\n" + dump_entry(e)
     path.write_text(text, encoding="utf-8")
+
+
+def insert_field(kind: str, entry_id: str, key: str, value: str) -> bool:
+    """Ajoute « key: value » à une entrée existante, juste après sa ligne « year »,
+    sans réécrire le reste du fichier (commentaires et mise en forme conservés)."""
+    path = DATA / FILES[kind]
+    lines = path.read_text(encoding="utf-8").split("\n")
+    try:
+        start = lines.index(f"- id: {entry_id}")
+    except ValueError:
+        return False
+    for i in range(start + 1, len(lines)):
+        if lines[i].startswith("- "):
+            break
+        if lines[i].startswith("  year:"):
+            lines.insert(i + 1, f"  {key}: {json.dumps(value, ensure_ascii=False)}")
+            path.write_text("\n".join(lines), encoding="utf-8")
+            return True
+    return False
+
+
+def fill_affiliations(new: dict[str, list[dict]], limit: int, dry_run: bool) -> tuple[int, list[str]]:
+    """Complète via OpenAlex l'affiliation du premier auteur, pour les nouvelles entrées
+    puis pour les entrées existantes qui n'en ont pas encore (au plus « limit » requêtes)."""
+    todo = [(kind, e, True) for kind, entries in new.items() for e in entries]
+    for kind, name in FILES.items():
+        path = DATA / name
+        for e in (yaml.safe_load(path.read_text(encoding="utf-8")) or []) if path.exists() else []:
+            if e.get("status") != "rejected":
+                todo.append((kind, e, False))
+    filled, errors, asked = 0, [], 0
+    for kind, e, is_new in todo:
+        links = e.get("links") or {}
+        if e.get("affiliation") or not e.get("authors") or not (links.get("doi") or links.get("arxiv")):
+            continue
+        if asked >= limit:
+            break
+        asked += 1
+        try:
+            aff = openalex_affiliation(links)
+        except Exception as exc:  # on n'insiste pas : une prochaine collecte réessaiera
+            errors.append(f"openalex (affiliation de {e['id']}) : {type(exc).__name__}: {exc}")
+            if len(errors) >= 2:
+                break
+            continue
+        if not aff:
+            continue
+        if is_new:
+            e["affiliation"] = aff
+            filled += 1
+        elif dry_run or insert_field(kind, e["id"], "affiliation", aff):
+            filled += 1
+    return filled, errors
 
 
 # --------------------------------------------------------------------- Principal
@@ -522,6 +612,13 @@ def main() -> int:
         existing_keys |= keys_of(c["links"], c["title"])
         new[c["kind"]].append(to_entry(c, cls, entry_id, today))
 
+    filled, aff_errors = 0, []
+    if "openalex" in wanted:
+        filled, aff_errors = fill_affiliations(new, cfg.get("max_affiliation_lookups", 60), args.dry_run)
+        errors += aff_errors
+        for kind, entries in new.items():
+            new[kind] = [{k: e[k] for k in FIELD_ORDER if e.get(k) is not None} for e in entries]
+
     total = sum(len(v) for v in new.values())
     lines = [f"Collecte du {today.isoformat()} (publications depuis le {since.isoformat()}).", ""]
     lines += [f"**{total} nouvelle(s) entrée(s)** en `to_review` : "
@@ -530,6 +627,8 @@ def main() -> int:
     lines += ["| Source | Résultats bruts | Ajoutées |", "|---|---|---|"]
     lines += [f"| {s} | {st['résultats']} | {per_source.get(s, 0)} |" for s, st in stats.items()]
     lines += ["", "Écartés : " + ", ".join(f"{v} {k}" for k, v in skipped.items()) + "."]
+    if filled:
+        lines += ["", f"Affiliation du premier auteur complétée via OpenAlex pour {filled} entrée(s)."]
     if total:
         lines += ["", "### Entrées ajoutées", ""]
         for kind, entries in new.items():
