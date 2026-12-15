@@ -62,6 +62,7 @@
   title: 'A Layer of Late Victorian London: The Building Footprints from the 1:1,056 Ordnance Survey Map
     (1891-1896)'
   year: 2026
+  affiliation: "École Polytechnique Fédérale de Lausanne"
   authors: ['Petitpierre, Rémi', 'di Lenardo, Isabella', 'Hudson, Polly', 'Herold, Hendrik', 'McDonough,
       Katherine', 'Hecht, Robert', 'Vaienti, Beatrice', 'Fleet, Christopher']
   venue: Zenodo
@@ -131,6 +132,7 @@
   title: 'Research record for: Mid-Infrared Spectroscopy and Machine Learning for Plastic Classification:
     A Critical Review (search record, coding, statistics, figure scripts and reliability materials)'
   year: 2026
+  affiliation: "Michigan Technological University"
   authors: ['Abdelghani, Bassam A.', 'Bar-Ziv, Ezra', 'Long, Fei']
   venue: Zenodo
   summary: 'Research record for the critical review "Mid-Infrared Spectroscopy and Machine Learning for
@@ -154,6 +156,7 @@
   kind: dataset
   title: 'REPUBLIC segmentation of the States General resolutions, v14: sessions, resolutions and paragraphs'
   year: 2026
+  affiliation: "Huygens Institute for History and Culture of the Netherlands"
   authors: ['Koolen, Marijn', 'Hoekstra, Rik', 'Renkema, Esger', 'Sluijter, Ronald', 'Oddens, Joris',
     'van Koert, Rutger', 'Dijkstra, Ger']
   venue: Zenodo
