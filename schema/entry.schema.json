@@ -11,6 +11,7 @@
     "title": {"type": "string", "minLength": 3},
     "year": {"type": "integer", "minimum": 1950, "maximum": 2100},
     "authors": {"type": "array", "items": {"type": "string"}},
+    "affiliation": {"type": "string", "description": "Affiliation principale du premier auteur (institution)."},
     "venue": {"type": "string", "description": "Conférence, revue ou plateforme."},
     "summary": {"type": "string", "description": "Une à trois phrases, en français ou en anglais."},
     "tasks": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},

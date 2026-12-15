@@ -103,14 +103,20 @@ def write_entry(item, by_id, labels):
     }
     if item.get("summary"):
         meta["description"] = " ".join(item["summary"].split())
-    if item.get("authors"):
+    authors = [a for a in item.get("authors", []) if a != "et al."]
+    if authors:
         meta["author"] = ", ".join(item["authors"])
+    # colonnes « Premier auteur » et « Affiliation » des tableaux (tiret si inconnu)
+    meta["premier-auteur"] = authors[0] if authors else "–"
+    meta["affiliation"] = item.get("affiliation") or "–"
     # la fiche est générée : « Voir la source » pointerait vers un fichier absent
     meta["repo-actions"] = False
 
     rows = [("Type", md(item["_label"])), ("Année", str(item["year"]))]
     if item.get("venue"):
         rows.append(("Publication", md(item["venue"])))
+    if item.get("affiliation"):
+        rows.append(("Affiliation", md(item["affiliation"])))
     rows.append(("Tâches", terms("tasks")))
     rows.append(("Patrimoine", terms("heritage_types")))
     if item.get("modalities"):

@@ -45,6 +45,7 @@ def test_fiches_glossaire_et_rejets(tmp_path, monkeypatch):
     assert "ancienne.qmd" not in fiches  # anciennes fiches générées nettoyées
     meta, text = read_front(site / "etat-de-l-art/articles/artemis-2021.qmd")
     assert meta["annee"] == 2021 and meta["statut"] == "Validé"
+    assert meta["premier-auteur"] == "Panos Achlioptas"
     assert "Légendage d'images" in meta["categories"]  # libellé tiré du glossaire
     assert "](../../glossaire.qmd#legendage)" in text
     assert "](https://arxiv.org/abs/2101.07396)" in text
