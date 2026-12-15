@@ -108,6 +108,10 @@ def fake_http_get(url, headers=None, pause=1.0, tries=4):
 def repo(tmp_path, monkeypatch):
     for d in ("data", "schema", "scripts"):
         shutil.copytree(ROOT / d, tmp_path / d)
+    # Les tests partent d'entrées sans affiliation, quel que soit l'état de data/.
+    for f in (tmp_path / "data").glob("*.yml"):
+        lines = f.read_text(encoding="utf-8").split("\n")
+        f.write_text("\n".join(ln for ln in lines if not ln.startswith("  affiliation:")), encoding="utf-8")
     monkeypatch.setattr(collect, "DATA", tmp_path / "data")
     monkeypatch.setattr(collect, "ROOT", tmp_path)
     monkeypatch.setattr(validate, "ROOT", tmp_path)

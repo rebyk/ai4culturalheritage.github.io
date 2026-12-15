@@ -3,6 +3,7 @@
   kind: article
   title: "ArtEmis: Affective Language for Visual Art"
   year: 2021
+  affiliation: "Stanford University"
   authors: [Panos Achlioptas, Maks Ovsjanikov, Kilichbek Haydarov, Mohamed Elhoseiny, Leonidas Guibas]
   venue: CVPR 2021
   summary: >-
@@ -23,6 +24,7 @@
   kind: article
   title: 'ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation'
   year: 2026
+  affiliation: "Munich Center for Machine Learning"
   authors: [Yiming Du, Xuqin Wang, Yang Bai, Tao Wu, Zihao Zhu, Jianfei LI, Riccardo Marin, Gitta Kutyniok,
     David Rügamer]
   venue: arXiv
@@ -45,6 +47,7 @@
   title: Classification of Persian Miniature Painting Schools Using a Vision Transformer and Transfer
     Learning
   year: 2027
+  affiliation: "Hamedan University of Technology"
   authors: [Darya Seifi Zarei, HamidReza Shahdoosti]
   venue: Power, Control and Data Processing Systems
   summary: The automated attribution of historical paintings to their school of origin is a long-standing
@@ -91,6 +94,7 @@
   title: 'Near-duplicate Leakage in Fine-art Classification: A Leakage-controlled Evaluation Protocol
     and Multi-Seed Benchmark with Perceptual Hash Deduplication'
   year: 2026
+  affiliation: "University of Diyala"
   authors: [Haitham Qutaiba Ghadhban]
   venue: International journal of intelligent engineering and systems
   summary: Random splits of fine-art datasets that contain near-duplicate images inflate accuracy estimates,
@@ -114,6 +118,7 @@
   kind: article
   title: Computational Methods for Historical Manuscript Analysis and Cultural Heritage Preservation
   year: 2026
+  affiliation: "Bukhara State University"
   authors: [Nodira Radjabova, Anvar Tursunov, Kamilla Karimova, Salimjon Evatov, Oynisa Muxammadiyeva,
     Oxunjon Bobokulov, Akhmedova Mushtariy Farkhod kizi]
   venue: Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
@@ -138,6 +143,7 @@
   title: Artificial Intelligence-Based Secure Information Systems for the Digital Preservation and Analysis
     of Islamic Cultural Heritage
   year: 2026
+  affiliation: "National University of Uzbekistan"
   authors: [Lalikhon Mukhamedjanova, MALIKA BOTIR QIZI PULATOVA, Бекбаев Рауф Рустамович, Narzulla Juraev,
     Ahmadjon Muhamadovich Mavlonov, Aldasheva Sayyoraxon To'lqinqovna, Shohista Niyozova, Shoira Amonturdiyeva]
   venue: Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
@@ -162,6 +168,7 @@
   title: Machine Learning and Computer Vision for Secure, Automated Classification of Historical Documents
     and Cultural Heritage Collections
   year: 2026
+  affiliation: "Mamun University"
   authors: [Umidbek M. Abdalov, Flora Kuluyeva, Farangiz Sadullayeva, Aleksey Gorin, Umida Elova, Iskandar
       Khamraev, Baxrom Saidusmanov]
   venue: Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
@@ -185,6 +192,7 @@
   kind: article
   title: Visual inference and systematic misrecognition of isolated early Chinese graphs by non-specialists
   year: 2026
+  affiliation: "Beijing Institute of Technology"
   authors: [Yahui Yang, Yue Qi, Shihui Yang, Zihan Lin, Yan Zhou]
   venue: npj Heritage Science
   summary: We present an item-aligned study of how 120 non-specialists interpreted 60 isolated early Chinese
@@ -207,6 +215,7 @@
   kind: article
   title: GAN and reinforcement learning for intangible cultural heritage brand innovation
   year: 2026
+  affiliation: "Jilin International Studies University"
   authors: [Xue Xue, Yingbo Cui, Yanggi Kim]
   venue: Scientific Reports
   summary: This study proposes and validates an artificial intelligence-driven framework that integrates
@@ -229,6 +238,7 @@
   kind: article
   title: AI-Based Educational Technologies for Digital Philology and Cultural Heritage Preservation
   year: 2026
+  affiliation: "Asia International University"
   authors: [Muhayyo Ruziyevna Mirzayeva, Muzaffar Abdumutalibovich Kurbanov, Gulnoza Shavkatova, Zarnigor
       Abdullayeva, Babur Madiyarov, Surayyo Xamidova, Dilshoda Rakhmonova]
   venue: Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
@@ -253,6 +263,7 @@
   title: Artificial Intelligence and Digital Humanities Approaches to Islamic Heritage and Historiographical
     Source Studies
   year: 2026
+  affiliation: "Termez University of Economics and Service"
   authors: [Абдисаттор Қосимов, Gularam Masharipova, Lochin Elimov, Jahongir Ergashev, Alisher Rajabov,
     Kulboyeva Dilnoza Abdugufurovna, Nodiraxon Nishonova]
   venue: Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications
@@ -277,6 +288,7 @@
   title: 'Computational Hermeneutics and Provenance Verification in AI-Assisted Archival Research: Methodological
     Standards for Independent Scholars'
   year: 2026
+  affiliation: "SK Ideanox Digital, Islamabad, Pakistan"
   authors: [Sajid Khan]
   venue: Zenodo (CERN European Organization for Nuclear Research)
   summary: Artificial intelligence - spanning Handwritten Text Recognition (HTR) engines like Transkribus
@@ -299,6 +311,7 @@
   kind: article
   title: Named Entity Recognition and Grounding for Ukiyo-e Artworks
   year: 2026
+  affiliation: "Ritsumeikan University"
   authors: [Bohao Wu, Akira Maeda]
   venue: Information
   summary: Ukiyo-e, a genre of Japanese art from the Edo period (1603–1868), consists mostly of woodblock
@@ -321,6 +334,7 @@
   title: 'From augmented reality to in-person cultural experiences: the role of nostalgia in shaping offline
     experience intention for intangible cultural heritage'
   year: 2026
+  affiliation: "Anhui Institute of Information Technology"
   authors: [Liang Jin, Yuan-Hui Liang, Le Su]
   venue: Scientific Reports
   summary: Augmented reality (AR) offers new ways to present intangible cultural heritage (ICH), yet the
@@ -343,6 +357,7 @@
   title: 'The Role of Artificial Intelligence in Enhancing Archival and Cultural Heritage Preservation
     in Libraries in Low- and Middle-Income Countries: A Systematic Review'
   year: 2026
+  affiliation: "University of South Africa"
   authors: [N. Mosha, P. Ngulube, Martha Lyaka]
   venue: The Heritage
   summary: Artificial intelligence (AI) is increasingly transforming archival and cultural heritage preservation
@@ -381,3 +396,72 @@
   status: to_review
   notes: Ajouté automatiquement depuis semantic-scholar. Résumé = début du résumé d'origine, à reformuler.
     Vérifier le classement.
+
+- id: '2027'
+  kind: article
+  title: مطالعه تجربه زیسته هواداران از خشونت در استادیوم‌های فوتبال
+  year: 2027
+  authors: [غلامرضا میرزامحمدی, ویهه وانی, فاطمه عبدوی]
+  affiliation: Farhangian University
+  venue: مدیریت و توسعه ورزش
+  summary: The purpose of the article. The study aims to substantiate the functional requirements, develop
+    the logical architecture, and present the software implementation of an information system for the
+    digital archiving of genealogical documents, ensuring source-level traceability and a strict separation
+    between raw machine transcription and expert-verified historical data.
+  tasks: [ocr-htr, dating-attribution]
+  heritage_types: [manuscripts, archives]
+  modalities: [image, text]
+  links:
+    doi: 10.22124/jsmd.2025.27960.2912
+    paper: https://doi.org/10.22124/jsmd.2025.27960.2912
+  added: 2026-12-15
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
+    d'origine, à reformuler. Vérifier le classement.
+
+- id: disentangling-differance-emergent-aesthetic-realism-representation-2026
+  kind: article
+  title: 'Disentangling Différance: Emergent Aesthetic Realism in Representation Learning'
+  year: 2026
+  authors: [Alexander Rusnak, Margo Novikov, Frédé́ric Kaplan]
+  affiliation: École Polytechnique Fédérale de Lausanne
+  venue: Computational Humanities Research
+  summary: Computational methods in art and visual studies increasingly rely on partially opaque deep
+    learning models whose interpretation is shaped by the epistemic frameworks that underwrite both their
+    design and the interpretation of their outputs. A clear tension arises between post-structuralist
+    accounts of how organization emerges in trained networks and accumulating evidence from representation…
+  tasks: [affective-analysis]
+  heritage_types: [intangible]
+  modalities: [image]
+  links:
+    doi: 10.1017/chr.2026.10058
+    paper: https://doi.org/10.1017/chr.2026.10058
+  added: 2026-12-15
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
+    d'origine, à reformuler. Vérifier le classement.
+
+- id: information-system-digital-archiving-genealogical-documents-2026
+  kind: article
+  title: 'Information system for digital archiving of genealogical documents: architecture, functional
+    requirements, and software implementation'
+  year: 2026
+  authors: [A. Spektor]
+  venue: Visnyk of Kharkiv State Academy of Culture
+  summary: The purpose of the article. The study aims to substantiate the functional requirements, develop
+    the logical architecture, and present the software implementation of an information system for the
+    digital archiving of genealogical documents, ensuring source-level traceability and a strict separation
+    between raw machine transcription and expert-verified historical data.
+  tasks: [ocr-htr, dating-attribution]
+  heritage_types: [manuscripts, archives]
+  modalities: [image, text]
+  links:
+    doi: 10.31516/2410-5333.070.17
+    paper: https://doi.org/10.31516/2410-5333.070.17
+  added: 2026-12-15
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
