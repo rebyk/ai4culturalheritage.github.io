@@ -36,6 +36,9 @@ per_query: 25
 # Nombre maximal de nouvelles entrées ajoutées par source et par exécution,
 # pour garder la relecture faisable.
 max_new_per_source: 25
+# Nombre maximal de requêtes OpenAlex par exécution pour compléter l'affiliation
+# du premier auteur (nouvelles entrées d'abord, puis entrées existantes).
+max_affiliation_lookups: 60
 
 # Filtre de pertinence : il faut au moins un terme de chaque liste.
 relevance:

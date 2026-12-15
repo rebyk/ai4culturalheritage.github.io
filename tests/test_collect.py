@@ -50,7 +50,8 @@ ARXIV_XML = f"""<?xml version="1.0" encoding="UTF-8"?>
 OPENALEX = {"results": [
     {   # même article que l'entrée arXiv (par le DOI) : doit être fusionné
         "doi": "https://doi.org/10.1234/example.1", "title": "A Transformer for Handwritten Text Recognition in Medieval Manuscripts",
-        "publication_date": RECENT, "authorships": [{"author": {"display_name": "Ada Lovelace"}}],
+        "publication_date": RECENT, "authorships": [{"author": {"display_name": "Ada Lovelace"},
+                                                    "institutions": [{"display_name": "University of London"}]}],
         "primary_location": {"landing_page_url": "https://journal.example/paper1", "source": {"display_name": "Journal of Digital Humanities"}},
         "abstract_inverted_index": {"Deep": [0], "learning": [1], "for": [2], "manuscripts.": [3]},
     },
@@ -87,10 +88,15 @@ ZENODO = {"hits": {"hits": [{
 }]}}
 
 
+# Notice OpenAlex d'une publication cherchée par DOI (complément d'affiliation).
+WORK = {"authorships": [{"author": {"display_name": "X"}, "institutions": [],
+                         "raw_affiliation_strings": ["Stanford University, CA, USA"]}]}
+
+
 def fake_http_get(url, headers=None, pause=1.0, tries=4):
     if "arxiv.org" in url:
         return ARXIV_XML.encode()
-    table = [("openalex", OPENALEX), ("semanticscholar", S2), ("papers/search", HF_PAPERS),
+    table = [("/works/doi:", WORK), ("openalex", OPENALEX), ("semanticscholar", S2), ("papers/search", HF_PAPERS),
              ("api/datasets", HF_DATASETS), ("api/models", HF_MODELS), ("zenodo", ZENODO)]
     for marker, payload in table:
         if marker in url:
@@ -148,6 +154,13 @@ def test_collecte_complete(repo, monkeypatch):
     # Indice benchmark/dataset, auteurs tronqués.
     bench = next(e for e in new.values() if e["title"].startswith("A benchmark for OCR"))
     assert "benchmarks.yml" in bench["notes"] and bench["authors"][-1] == "et al."
+
+    # Affiliation du premier auteur : reprise d'OpenAlex à la fusion, et complétée
+    # après coup pour l'entrée existante ArtEmis (recherche par DOI arXiv).
+    assert htr[0]["affiliation"] == "University of London"
+    assert entries["artemis-2021"]["affiliation"] == "Stanford University, CA, USA"
+    assert "# Articles scientifiques" in (repo / "data/articles.yml").read_text()  # commentaires conservés
+    assert "Affiliation du premier auteur complétée" in (repo / "report.md").read_text()
 
     kinds = {e["kind"] for e in new.values()}
     assert {"article", "dataset", "method"} <= kinds

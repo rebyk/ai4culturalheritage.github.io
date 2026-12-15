@@ -8,13 +8,14 @@ listing:
   type: table
   sort: "ajoute desc"
   max-items: 10
-  fields: [ajoute, type-entree, title, annee, statut]
+  fields: [ajoute, type-entree, title, premier-auteur, affiliation, annee]
   field-display-names:
     ajoute: "Ajouté le"
     type-entree: "Type"
     title: "Titre"
+    premier-auteur: "Premier auteur"
+    affiliation: "Affiliation"
     annee: "Année"
-    statut: "Statut"
   sort-ui: false
   filter-ui: false
 ---
