@@ -448,6 +448,7 @@
   title: 'Information system for digital archiving of genealogical documents: architecture, functional
     requirements, and software implementation'
   year: 2026
+  affiliation: "Lviv Polytechnic National University"
   authors: [A. Spektor]
   venue: Visnyk of Kharkiv State Academy of Culture
   summary: The purpose of the article. The study aims to substantiate the functional requirements, develop
@@ -461,6 +462,308 @@
     doi: 10.31516/2410-5333.070.17
     paper: https://doi.org/10.31516/2410-5333.070.17
   added: 2026-12-15
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: composed-image-retrieval-cultural-heritage-collections-2026
+  kind: article
+  title: Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative
+    Multimodal Large Language Models
+  year: 2026
+  authors: [Fan Xu, Yahanaa Mathansingh, Luis A. Leiva]
+  affiliation: University of Luxembourg
+  venue: arXiv
+  summary: Composed Image Retrieval (CIR) aims to retrieve target images from an image gallery by combining
+    a reference image with a textual modifier describing desired semantic changes. While recent CIR approaches
+    operate primarily in a shared multimodal embedding space to perform CIR tasks, this paper empirically
+    investigates a generative single-modality formulation for cultural heritage collections.
+  tasks: [retrieval, metadata-enrichment]
+  heritage_types: [archives, intangible]
+  modalities: [image, text, multimodal, metadata]
+  links:
+    arxiv: '2612.24609'
+    doi: 10.63744/Tju00L5OBZYD
+  added: 2026-12-21
+  source: arxiv
+  status: to_review
+  notes: Ajouté automatiquement depuis arxiv. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: searching-places-historical-photo-archives-fusing-2026
+  kind: article
+  title: Searching Places in Historical Photo Archives by Fusing Complementary Visual Features
+  year: 2026
+  authors: [Ratan Sebastian, Eric Müller-Budack, Anett Hoppe, Ralph Ewerth]
+  affiliation: Technische Informationsbibliothek (TIB)
+  venue: arXiv
+  summary: Finding other photographs of the same building or place in a historical archives supports metadata
+    enrichment and search. This is usually treated as instance-level image retrieval and solved with a
+    single model which generates an image embedding trained to match the same place across viewpoints.
+  tasks: [retrieval, metadata-enrichment]
+  heritage_types: [archives, photographs]
+  modalities: [image, metadata]
+  links:
+    arxiv: '2612.23898'
+  added: 2026-12-21
+  source: arxiv
+  status: to_review
+  notes: Ajouté automatiquement depuis arxiv. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: signs-past-patterns-present-automatic-classification-2026
+  kind: article
+  title: 'Signs of the Past, Patterns of the Present: On the Automatic Classification of Old Babylonian
+    Cuneiform Signs'
+  year: 2026
+  authors: [Eli Verwimp, Gustav Ryberg Smidt, Hendrik Hameeuw, Katrien DE GRAEF]
+  affiliation: KU Leuven
+  venue: Journal on Computing and Cultural Heritage
+  summary: The work in this paper describes the training and evaluation of machine learning (ML) techniques
+    for the classification of cuneiform signs. There is a lot of variability in cuneiform signs, depending
+    on where they come from, for what and by whom they were written, but also how they were digitized.
+  tasks: [classification]
+  heritage_types: [manuscripts, archaeology]
+  modalities: [image, text]
+  links:
+    doi: 10.1145/3875010
+    paper: https://doi.org/10.1145/3875010
+  added: 2026-12-21
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
+    d'origine, à reformuler. Vérifier le classement.
+
+- id: evidence-aware-multimodal-auditing-museum-image-2026
+  kind: article
+  title: Evidence aware multimodal auditing of museum image metadata consistency
+  year: 2026
+  authors: [Peng Yue, Jia Hou, Xiao Zhang, Qingfeng Zhang]
+  affiliation: Kangwon National University
+  venue: npj Heritage Science
+  summary: Single catalogue photographs provide incomplete evidence for auditing museum metadata. We assembled
+    295 lacquerware objects from an inherited registry of National Palace Museum Taipei records, yielding
+    834 adjudicated claims and 1478 authentic or perturbed rows.
+  tasks: [metadata-enrichment]
+  heritage_types: [photographs]
+  modalities: [image, multimodal, metadata]
+  links:
+    doi: 10.1038/s40494-026-03297-7
+    paper: https://doi.org/10.1038/s40494-026-03297-7
+  added: 2026-12-21
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: ontology-emotional-resonance-civilization-information-consumption-2026
+  kind: article
+  title: The Ontology of Emotional Resonance ー The Civilization of Information Consumption, the Hyper-S
+    Crystallization of Generative-Resonance Richness, and the Endogenous Emergence of Generative-Resonance
+    Ethics
+  year: 2026
+  authors: [Kazunori Ohumi]
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  summary: 1. Short Description This study develops an ontology of emotional resonance grounded in Generative-Resonance
+    Theory (E = ΦR).
+  tasks: [affective-analysis]
+  heritage_types: [artworks]
+  modalities: [image]
+  links:
+    doi: 10.5281/zenodo.25433967
+    paper: https://doi.org/10.5281/zenodo.25433967
+  added: 2026-12-21
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: seq-623-archival-provenance-february-2025-2026
+  kind: article
+  title: 'Seq 623_ Archival Provenance of February 2025 Handwritten Implementation Logs: Vendor-Neutral
+    Multi-Cloud & Observability Stack (Kubernetes, Terraform, Prometheus/Grafana), Heterogeneous Compute
+    Allocation, Epistemic Quarantine of Optimistic AI Roadmaps, and Cognitive Sustainability'
+  year: 2026
+  authors: [Yoko(洋子) Hasebe (長谷部)]
+  affiliation: Autonomous Living & Physical Infrastructure Institute (ALPII), Iwakuni, Yamaguchi, Japan
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  summary: This working monograph establishes the archival provenance of six handwritten ring-notebook
+    spreads recorded through February 10, 2025, extending the pre-publication ideation lineage of the
+    Autonomous Living & Physical Infrastructure Institute (ALPII) immediately following the February 9
+    proactive-RTO archive (Seq 622_) and bridging into ALPII's March 2025 foundational monograph on Real-Time…
+  tasks: [retrieval, dating-attribution, metadata-enrichment]
+  heritage_types: [manuscripts, archives, intangible]
+  modalities: [text, metadata]
+  links:
+    doi: 10.5281/zenodo.25425098
+    paper: https://doi.org/10.5281/zenodo.25425098
+  added: 2026-12-21
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: seq-627-genesis-layer-archival-provenance-2026
+  kind: article
+  title: 'Seq 627_ Genesis-Layer Archival Provenance of September–October 2024 Pre-Notebook Primary Logs
+    ("Episode 0"): Early Decentralized Compute & Federated Learning Literacy, CNN/OMP-K/Nobel Recognition-Lag
+    Study, Longitudinal Cognitive Arc from Subjective AI Framing to HIC Verification, Embodied Physical-Layer
+    Gaps, and Credential Redaction Hygiene'
+  year: 2026
+  authors: [Yoko(洋子) Hasebe (長谷部)]
+  affiliation: Autonomous Living & Physical Infrastructure Institute (ALPII), Iwakuni, Yamaguchi, Japan
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  summary: This working monograph documents the earliest ("Episode 0") genesis-layer archival provenance
+    of six handwritten notebook spreads recorded between September 13 and circa October 18, 2024—chronologically
+    preceding Seq 625_ (October 9–November 4, 2024), Seq 626_ (circa October 27, 2024), and the late-2024
+    to February 2025 ring-notebook series (Seq 618_–Seq 624_). Grounded strictly in dated…
+  tasks: [retrieval, dating-attribution, metadata-enrichment, affective-analysis]
+  heritage_types: [manuscripts, archives, museum-objects, intangible]
+  modalities: [text, metadata]
+  links:
+    doi: 10.5281/zenodo.25431632
+    paper: https://doi.org/10.5281/zenodo.25431632
+  added: 2026-12-21
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: engaging-document-theory-toward-ai-assisted-2026
+  kind: article
+  title: Engaging Document Theory toward AI-Assisted Metadata Production for Historical Ephemera
+  year: 2026
+  authors: [Robert Aspenskog]
+  affiliation: Linnaeus University
+  venue: Proceedings from the Document Academy
+  summary: Historical printed ephemera preserved in library collections often remain difficult to discover
+    because individual items lack searchable descriptions. This paper examines how document theory can
+    guide knowledge organisation through metadata production for digitised historical restaurant menus.
+  tasks: [metadata-enrichment]
+  heritage_types: [printed-documents]
+  modalities: [image, text, multimodal, metadata]
+  links:
+    doi: 10.35492/docam/13/1/22
+    paper: https://doi.org/10.35492/docam/13/1/22
+  added: 2026-12-21
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: hidden-history-soviet-artificial-intelligence-seven-2026
+  kind: article
+  title: 'The Hidden History of Soviet Artificial Intelligence: Seven Verbatim Citation Audits, Declassified
+    Cold War Translations, and a 6-Axis Archival Coverage Framework (1930–1995)'
+  year: 2026
+  authors: [Valery Manokhin]
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  summary: 'The Hidden History of Soviet Artificial Intelligence: Seven Verbatim Citation Audits, Declassified
+    Cold War Translations, and a 6-Axis Archival Coverage Framework (1930–1995) Standard histories of
+    artificial intelligence trace modern machine learning along a nearly unbroken North Atlantic trajectory
+    from McCulloch–Pitts (1943) and Dartmouth (1956) through backpropagation (1986), convolutional…'
+  tasks: [generation]
+  heritage_types: [archives]
+  modalities: [text]
+  links:
+    doi: 10.5281/zenodo.25420504
+    paper: https://doi.org/10.5281/zenodo.25420504
+  added: 2026-12-21
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: seq-621-archival-provenance-early-2025-2026
+  kind: article
+  title: 'Seq 621_ Archival Provenance of Early-2025 Handwritten Ideation Logs: Dual RTO Genesis (Real-Time
+    Optimization and Recovery Time Objective), the "Human Super-Agent" Hybrid Decision Model, Foundational
+    Deep-Learning Literacy, and Strict Redaction Hygiene'
+  year: 2026
+  authors: [Yoko(洋子) Hasebe (長谷部)]
+  affiliation: Autonomous Living & Physical Infrastructure Institute (ALPII), Iwakuni, Yamaguchi, Japan
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  summary: This working monograph establishes the archival provenance of six handwritten ring-notebook
+    spreads recorded in late January through February 2025, documenting the immediate conceptual genesis
+    of the Autonomous Living & Physical Infrastructure Institute (ALPII)'s core architectures prior to
+    its March 2025 foundational monograph on Real-Time Optimization (RTO), PQDL, and Super-Agents…
+  tasks: [retrieval, dating-attribution, metadata-enrichment, generation]
+  heritage_types: [manuscripts, archives, intangible]
+  modalities: [image, text, multimodal, metadata]
+  links:
+    doi: 10.5281/zenodo.25420973
+    paper: https://doi.org/10.5281/zenodo.25420973
+  added: 2026-12-21
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: cr-based-document-search-generative-ai-2026
+  kind: article
+  title: 'CR-Based Document Search in Generative AI and Search Engine Orchestration: An OCR-Driven Extension
+    of GASEO for Intent-Aware Retrieval of Scanned PDFs, Image Documents, and Photographed Paper Materials'
+  year: 2026
+  authors: [Jincheng Zhang]
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  summary: A substantial proportion of valuable information remains stored in documents whose contents
+    are represented as images rather than directly searchable digital text. Scanned PDF files, photographed
+    paper documents, image-based reports, historical records, printed books, archival materials, and document
+    photographs may contain extensive textual information that cannot be retrieved reliably through…
+  tasks: [ocr-htr, retrieval, dating-attribution]
+  heritage_types: [printed-documents, archives, photographs]
+  modalities: [image, text]
+  links:
+    doi: 10.5281/zenodo.25370129
+    paper: https://doi.org/10.5281/zenodo.25370129
+  added: 2026-12-21
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: automated-indexing-historical-postcards-end-end-2026
+  kind: article
+  title: 'Automated Indexing of Historical Postcards: An End-to-End Approach Combining Image and Text
+    Analysis'
+  year: 2026
+  authors: [Matthieu Pélingre, Salvatore Tabbone]
+  affiliation: Centre National de la Recherche Scientifique
+  venue: Journal on Computing and Cultural Heritage
+  summary: Historical postcards are of great interest to different researchers and especially historians.
+    Preserving these documents for future generations is important.
+  tasks: [classification, object-detection, named-entity-recognition]
+  heritage_types: [intangible]
+  modalities: [image, text, multimodal]
+  links:
+    doi: 10.1145/3843222
+    paper: https://doi.org/10.1145/3843222
+  added: 2026-12-21
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: ouija-ouija-ouija-reducing-repetition-hallucination-2026
+  kind: article
+  title: 'Ouija? Ouija? Ouija?: Reducing repetition and hallucination errors in archival OCR'
+  year: 2026
+  authors: [Jonathan Bourne, Joseph Nockels, Sarah Ames]
+  affiliation: University College London
+  venue: arXiv
+  summary: Vision Language Models (VLMs) have made significant advances in OCR, however, they can suffer
+    from catastrophic repetition loops and 'hallucination' or 'confabulation'. Using "The Spiritualist",
+    a 19th-century newspaper on the paranormal, we run a 20-resample grid search over 3 models, 7 DPIs,
+    and 5 temperatures, producing 2.9 million OCR reads.
+  tasks: [ocr-htr]
+  heritage_types: [printed-documents, archives]
+  modalities: [image, text, multimodal]
+  links:
+    doi: 10.48550/arxiv.2612.29271
+    arxiv: '2612.29271'
+    paper: https://arxiv.org/abs/2612.29271
+  added: 2026-12-21
   source: openalex
   status: to_review
   notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
