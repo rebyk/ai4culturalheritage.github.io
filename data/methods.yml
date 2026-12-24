@@ -54,3 +54,21 @@
   source: hugging-face
   status: to_review
   notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
+
+- id: mitra-sanskrit-ocr-htr-2026
+  kind: method
+  title: mitra sanskrit ocr htr
+  year: 2026
+  authors: [buddhist-nlp]
+  venue: Hugging Face Hub
+  tasks: [ocr-htr, generation]
+  heritage_types: [manuscripts]
+  modalities: [image, text]
+  links:
+    code: https://huggingface.co/buddhist-nlp/mitra-sanskrit-ocr-htr
+    website: https://huggingface.co/buddhist-nlp/mitra-sanskrit-ocr-htr
+  license: openrail
+  added: 2026-12-21
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
