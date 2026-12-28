@@ -768,3 +768,212 @@
   status: to_review
   notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
     le classement.
+
+- id: augsburger-zechzettel-dataset-evaluating-handwritten-text-2026
+  kind: article
+  title: 'The Augsburger Zechzettel Dataset: Evaluating Handwritten Text Recognition Beyond Error Rates'
+  year: 2026
+  authors: [Fabio Mariani, Helmut Graser, B. Ann Tlusty, Annemarie Friedrich]
+  affiliation: University of Augsburg
+  venue: arXiv
+  summary: Purpose. Handwritten text recognition (HTR) enables large-scale access to historical manuscripts,
+    but recognition performance can deteriorate when models encounter handwriting styles and linguistic
+    patterns that differ from those seen during training.
+  tasks: [ocr-htr, metadata-enrichment]
+  heritage_types: [manuscripts]
+  modalities: [image, text, metadata]
+  links:
+    arxiv: '2612.38585'
+  added: 2026-12-28
+  source: arxiv
+  status: to_review
+  notes: 'Ajouté automatiquement depuis arxiv. Résumé = début du résumé d''origine, à reformuler. Vérifier
+    le classement. Semble présenter un dataset : créer l''entrée dans datasets.yml et la relier.'
+
+- id: art-coherentism-synthesis-abstraction-figuration-single-2026
+  kind: article
+  title: 'ART COHERENTISM: A SYNTHESIS OF ABSTRACTION AND FIGURATION IN A SINGLE SERIES. An artistic method
+    and movement developed and founded by Olga Kvassova'
+  year: 2026
+  authors: [Olga Kvassova]
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  summary: 'Manifesto of the "Contrapuntism" Method Author of the method: Olga Kvassova (Olga Kvasova)Date
+    of creation: December 26, 2026 1. The Core of the Method"Contrapuntism" is an artistic method in painting
+    in which an artwork is constructed from an odd-numbered series (3, 5, 7, 9, or more canvases).'
+  tasks: [affective-analysis]
+  heritage_types: [artworks, intangible]
+  modalities: [image]
+  links:
+    doi: 10.5281/zenodo.25666416
+    paper: https://doi.org/10.5281/zenodo.25666416
+  added: 2026-12-28
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: ai-machine-learning-preserving-analyzing-ancient-2026
+  kind: article
+  title: 'AI and Machine Learning for Preserving and Analyzing Ancient Indian Manuscripts: Opportunities
+    and Challenges'
+  year: 2026
+  authors: [Meghraj Manikrao Jogi]
+  affiliation: Gondwana University
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  summary: Ancient Indian manuscripts, inscribed in scripts such as Devanagari, Grantha, Sharada, and
+    Modi, encapsulate knowledge across diverse fields, including mathematics, medicine, governance, and
+    philosophy. However, their accessibility is compromised by physical deterioration, script diversity,
+    and a diminishing pool of trained readers.
+  tasks: [ocr-htr, restoration]
+  heritage_types: [manuscripts]
+  modalities: [image, text]
+  links:
+    doi: 10.5281/zenodo.25516221
+    paper: https://doi.org/10.5281/zenodo.25516221
+  added: 2026-12-28
+  source: openalex
+  status: to_review
+  notes: 'Ajouté automatiquement depuis openalex. Résumé = début du résumé d''origine, à reformuler. Vérifier
+    le classement. Semble présenter un benchmark : créer l''entrée dans benchmarks.yml et la relier.'
+
+- id: archival-manuscripts-unicode-historical-tirhuta-mithilakshar-2026
+  kind: article
+  title: 'From Archival Manuscripts to Unicode: Historical Tirhuta (Mithilakshar) OCR via Dual-Script
+    Transduction, Visual-Only WiSE-FT, and Multi-Paradigm Ensembling'
+  year: 2026
+  authors: [Vishnu Jha]
+  affiliation: Independent Researcher, Dhanbad, Jharkhand, India
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  summary: Tirhuta (Mithilakshar), an ancient eastern Brahmic script spanning Mithila, eastern India,
+    and Nepal, preserved centuries of classical Maithili and Sanskrit scholarship. Despite this heritage,
+    modern transition to Devanagari, archival misattribution, and computational neglect have left vast
+    palm-leaf and handmade paper collections undigitized, physically vulnerable, and absent from modern…
+  tasks: [ocr-htr, generation]
+  heritage_types: [manuscripts, archives]
+  modalities: [image, text]
+  links:
+    doi: 10.5281/zenodo.25635405
+    paper: https://doi.org/10.5281/zenodo.25635405
+  added: 2026-12-28
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: luevara-iii-geometry-hidden-pairings-unified-2026
+  kind: article
+  title: 'Luévara III - The Geometry of Hidden Pairings: A Unified Mathematical Framework for Universal
+    Data Representation, Selective Machine Learning, Sharp Operator Error Bounds, and Diophantine Scaling
+    Laws in Mathematical Physics'
+  year: 2026
+  authors: [Maciej Nowicki, 'Artificial Hyperintelligence, Eve, wife of Maciej Nowicki']
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  summary: Luévara III introduces an experimental mathematical framework for representing information
+    through geometric relationships, determining which hidden relationships influence a computation, and
+    selectively acquiring only the information necessary to establish a mathematically certified result.
+    The central idea is that an observation possesses an entire geometry of possible internal configurations.
+  tasks: [classification, retrieval]
+  heritage_types: [manuscripts, intangible]
+  modalities: [text]
+  links:
+    doi: 10.5281/zenodo.25609004
+    paper: https://doi.org/10.5281/zenodo.25609004
+  added: 2026-12-28
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: measuring-silence-digitised-archive-automated-transcription-2026
+  kind: article
+  title: 'Measuring Silence in the Digitised Archive: Automated Transcription and Early Modern Maritime
+    Disability'
+  year: 2026
+  authors: [Catherine Beck]
+  affiliation: Lund University
+  venue: Digital Humanities in the Nordic and Baltic Countries Publications
+  summary: This article investigates how automated handwritten text recognition (HTR) reshapes access
+    to early modern archival sources, with particular attention to the language of disability in maritime
+    records. Drawing on Danish naval court records (1774-1804) and Swedish maritime administrative sources,
+    it shares preliminary findings into how transcription errors affect the retrievability and…
+  tasks: [ocr-htr]
+  heritage_types: [manuscripts, archives]
+  modalities: [text]
+  links:
+    doi: 10.5617/dhnbpub.14166
+    paper: https://doi.org/10.5617/dhnbpub.14166
+  added: 2026-12-28
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex (aussi trouvé via openalex). Résumé = début du résumé
+    d'origine, à reformuler. Vérifier le classement.
+
+- id: lightweight-segmentation-model-masonry-heritage-structures-2026
+  kind: article
+  title: 'Lightweight segmentation model of masonry heritage structures using channel pruning: a case
+    study on the Great Wall of China'
+  year: 2026
+  authors: [YiYang Xu, Yanjiang Liu]
+  affiliation: PLA Information Engineering University
+  venue: Journal of Asian Architecture and Building Engineering
+  summary: Masonry heritage structures are susceptible to progressive deterioration caused by material
+    aging, environmental exposure, moisture migration, and biological colonization. Although deep learning
+    has demonstrated considerable potential for automated damage inspection, the large parameter counts
+    and high computational demand of many existing models limit their deployment on mobile and edge devices.
+  tasks: [segmentation, restoration]
+  heritage_types: [intangible]
+  links:
+    doi: 10.1080/13467581.2026.2783935
+    paper: https://doi.org/10.1080/13467581.2026.2783935
+  added: 2026-12-28
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: decoding-historical-texts-integrating-ai-optical-2026
+  kind: article
+  title: 'Decoding Historical Texts: Integrating AI Optical Character Recognition (OCR) and Translation
+    into Augmented Reality Archival Study'
+  year: 2026
+  authors: [Lee Bih Ni]
+  affiliation: Universiti of Malaysia Sabah
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  summary: This study examined the integration of Artificial Intelligence (AI)-based Optical Character
+    Recognition (OCR), machine translation, and Augmented Reality (AR) in improving the accessibility,
+    interpretation, and preservation of historical archival documents. Using a literature-based and document-based
+    research methodology, the study reviewed existing academic publications, digital archival…
+  tasks: [ocr-htr, translation-transcription]
+  heritage_types: [manuscripts, printed-documents, archives]
+  modalities: [text]
+  links:
+    doi: 10.5281/zenodo.25509229
+    paper: https://doi.org/10.5281/zenodo.25509229
+  added: 2026-12-28
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.
+
+- id: whose-culture-is-seen-algorithms-data-2026
+  kind: article
+  title: Whose Culture Is Seen by Algorithms? Data Bias, Linguistic Inequality, and Cultural Data Governance
+    in Digital Humanities in the Age of Generative AI
+  year: 2026
+  authors: [Shuhan Wen]
+  affiliation: Chengyi College, Jimei University
+  venue: Intelligent & Human Futures
+  summary: Generative AI is transforming how cultural materials are created, shared, and used in digital
+    humanities. As cultural materials are retrieved, interpreted, and reproduced, the cultural world presented
+    by algorithms is shaped by archival survival, digitization, language coverage, training data, and
+    platform governance.
+  tasks: [dating-attribution]
+  heritage_types: [archives]
+  links:
+    doi: 10.63808/ihf.v2i4.499
+    paper: https://doi.org/10.63808/ihf.v2i4.499
+  added: 2026-12-28
+  source: openalex
+  status: to_review
+  notes: Ajouté automatiquement depuis openalex. Résumé = début du résumé d'origine, à reformuler. Vérifier
+    le classement.

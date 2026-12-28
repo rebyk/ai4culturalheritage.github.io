@@ -72,3 +72,57 @@
   source: hugging-face
   status: to_review
   notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
+
+- id: manuscript-page-cleaner-qwen-image-lora-2026
+  kind: method
+  title: manuscript page cleaner qwen image lora
+  year: 2026
+  authors: [yale-cultural-heritage]
+  venue: Hugging Face Hub
+  tasks: [generation]
+  heritage_types: [manuscripts]
+  modalities: [image, text]
+  links:
+    code: https://huggingface.co/yale-cultural-heritage/manuscript-page-cleaner-qwen-image-lora
+    website: https://huggingface.co/yale-cultural-heritage/manuscript-page-cleaner-qwen-image-lora
+  license: other
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face (aussi trouvé via hugging-face). Vérifier le classement.
+
+- id: manuscript-page-cleaner-2026
+  kind: method
+  title: manuscript page cleaner
+  year: 2026
+  authors: [yale-cultural-heritage]
+  venue: Hugging Face Hub
+  tasks: [segmentation]
+  heritage_types: [manuscripts]
+  modalities: [image, text]
+  links:
+    code: https://huggingface.co/yale-cultural-heritage/manuscript-page-cleaner
+    website: https://huggingface.co/yale-cultural-heritage/manuscript-page-cleaner
+  license: cc-by-nc-4.0
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face (aussi trouvé via hugging-face). Vérifier le classement.
+
+- id: sanskrit-manuscript-word-regions-yolo26s-640-2026
+  kind: method
+  title: sanskrit manuscript word regions yolo26s 640 v1
+  year: 2026
+  authors: [berkimren]
+  venue: Hugging Face Hub
+  tasks: [object-detection, ocr-htr]
+  heritage_types: [manuscripts]
+  modalities: [text]
+  links:
+    code: https://huggingface.co/berkimren/sanskrit-manuscript-word-regions-yolo26s-640-v1
+    website: https://huggingface.co/berkimren/sanskrit-manuscript-word-regions-yolo26s-640-v1
+  license: agpl-3.0
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Vérifier le classement.
