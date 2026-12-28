@@ -338,3 +338,277 @@
   status: rejected
   notes: Ajouté automatiquement depuis zenodo. Résumé = début du résumé d'origine, à reformuler. Vérifier
     le classement.
+
+- id: classical-chinese-furniture-open-access-museum-2026
+  kind: dataset
+  title: Classical Chinese Furniture Open-Access Museum Metadata Subset (37, 2027 Edition)
+  year: 2026
+  authors: [mingcodex]
+  venue: Hugging Face Hub
+  summary: Classical Chinese Furniture — Open-Access Museum Metadata Subset (37 Specimens, 2027 Edition)
+    Published by MingCodex — Classical Chinese Furniture Research Archive. Clean, lightweight JSONL metadata
+    covering 37 open-access/CC0 museum specimens (English title, Chinese name, historical period/date,
+    dimensions, timber/material attribution, collection source, museum source URL, and license) drawn…
+  tasks: [classification, metadata-enrichment]
+  heritage_types: [museum-objects]
+  modalities: [text, metadata]
+  links:
+    data: https://huggingface.co/datasets/mingcodex/mingcodex-museum-furniture-metadata-37
+    website: https://huggingface.co/datasets/mingcodex/mingcodex-museum-furniture-metadata-37
+  license: cc-by-nc-4.0
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.
+
+- id: open-museum-cloisonne-cc0-subset-30-2026
+  kind: dataset
+  title: Open Museum Cloisonné CC0 Subset (30 Public-Domain Records)
+  year: 2026
+  authors: [icloisonnecode]
+  venue: Hugging Face Hub
+  summary: Open Museum Cloisonné CC0 Subset (30 Public-Domain Records) A curated subset of 30 strictly
+    CC0 1.0 Public Domain museum cloisonné enamel images with full institutional provenance metadata (provenance_manifest.json
+    and Hugging Face metadata.jsonl). Source & License Policy Every image in this repository originates
+    from open-access CC0 museum holdings (no British Museum, no V&A, and no proprietary…
+  tasks: [dating-attribution, metadata-enrichment]
+  heritage_types: [photographs]
+  modalities: [image, metadata]
+  links:
+    data: https://huggingface.co/datasets/icloisonnecode/cloisonne-cc0-museum-subset
+    website: https://huggingface.co/datasets/icloisonnecode/cloisonne-cc0-museum-subset
+  license: cc0-1.0
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.
+
+- id: swiss-federal-council-minutes-htr-2026
+  kind: dataset
+  title: Swiss Federal Council Minutes HTR
+  year: 2026
+  authors: [dronefreak]
+  venue: Hugging Face Hub
+  summary: 'Minutes of the Swiss Federal Council, 1848-1903 Unofficial mirror of a handwriting recognition
+    test set: 2,751 single lines drawn at random from about 150,000 pages of handwritten minutes of the
+    Swiss Federal Council, each with its transcript, outline and baseline. Disclaimer This repository
+    is not an official release.'
+  tasks: [ocr-htr]
+  heritage_types: [manuscripts]
+  modalities: [image, text]
+  links:
+    data: https://huggingface.co/datasets/dronefreak/Swiss-Federal-Council-Minutes-HTR
+    website: https://huggingface.co/datasets/dronefreak/Swiss-Federal-Council-Minutes-HTR
+  license: cc-by-4.0
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.
+
+- id: rodrigo-htr-2026
+  kind: dataset
+  title: Rodrigo HTR
+  year: 2026
+  authors: [dronefreak]
+  venue: Hugging Face Hub
+  summary: 'Rodrigo: a Spanish Manuscript of 1545 Unofficial mirror of the Rodrigo corpus: 15,010 text
+    line images with palaeographic transcripts from "Historia de España del arçobispo Don Rodrigo", a
+    chronicle written by a single hand in 1545. Repacked into one viewer-ready table.'
+  tasks: [ocr-htr]
+  heritage_types: [manuscripts]
+  modalities: [image, text]
+  links:
+    data: https://huggingface.co/datasets/dronefreak/Rodrigo-HTR
+    website: https://huggingface.co/datasets/dronefreak/Rodrigo-HTR
+  license: cc-by-4.0
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.
+
+- id: bentham-htr-2026
+  kind: dataset
+  title: Bentham HTR
+  year: 2026
+  authors: [dronefreak]
+  venue: Hugging Face Hub
+  summary: 'Bentham Handwriting: HTRtS 2015 and Bentham R0 Unofficial mirror of two overlapping releases
+    of the Bentham papers for handwriting recognition: the data of the ICDAR 2015 HTRtS competition and
+    the Bentham R0 dataset. Works on law and moral philosophy by Jeremy Bentham, written in several hands,
+    with transcripts.'
+  tasks: [ocr-htr]
+  heritage_types: [manuscripts]
+  modalities: [text]
+  links:
+    data: https://huggingface.co/datasets/dronefreak/Bentham-HTR
+    website: https://huggingface.co/datasets/dronefreak/Bentham-HTR
+  license: cc-by-4.0
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.
+
+- id: voc-notarial-deeds-htr-2026
+  kind: dataset
+  title: VOC and Notarial Deeds HTR
+  year: 2026
+  authors: [dronefreak]
+  venue: Hugging Face Hub
+  summary: 'VOC and Notarial Deeds: Dutch Handwriting Unofficial mirror of the hand-made transcriptions
+    behind the "IJsberg" model of the Dutch National Archives: 6,350 scans from the Dutch East India Company
+    (VOC) and from notaries, transcribed line by line. Disclaimer This repository is not an official release.'
+  tasks: [ocr-htr]
+  heritage_types: [manuscripts, archives]
+  modalities: [image, text]
+  links:
+    data: https://huggingface.co/datasets/dronefreak/VOC-and-Notarial-Deeds-HTR
+    website: https://huggingface.co/datasets/dronefreak/VOC-and-Notarial-Deeds-HTR
+  license: cc-by-4.0
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.
+
+- id: haarlem-newspaper-ocr-1678-2026
+  kind: dataset
+  title: Haarlem newspaper OCR, 1678
+  year: 2026
+  authors: [foliokestrel]
+  venue: Hugging Face Hub
+  summary: Haarlem newspapers, 1678 Search 26,850 lines printed on 156 pages of the Oprechte Haerlemsche
+    courant. The KB open archive lists 78 issues for 1678.
+  tasks: [ocr-htr]
+  heritage_types: [printed-documents, archives]
+  modalities: [text]
+  links:
+    data: https://huggingface.co/datasets/foliokestrel/haarlem-1678-newspaper-ocr
+    website: https://huggingface.co/datasets/foliokestrel/haarlem-1678-newspaper-ocr
+  license: cc-by-4.0
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.
+
+- id: newseye-read-historical-newspapers-2026
+  kind: dataset
+  title: NewsEye / READ Historical Newspapers
+  year: 2026
+  authors: [dronefreak]
+  venue: Hugging Face Hub
+  summary: 'NewsEye / READ Historical Newspapers Unofficial mirror of six newspaper datasets of the NewsEye
+    and READ projects: 1,413 pages with corrected text, line positions, regions and, for three of the
+    sets, the article or text block of every line. Disclaimer This repository is not an official release.'
+  tasks: [ocr-htr]
+  heritage_types: [printed-documents]
+  modalities: [text]
+  links:
+    data: https://huggingface.co/datasets/dronefreak/NewsEye-Historical-Newspapers
+    website: https://huggingface.co/datasets/dronefreak/NewsEye-Historical-Newspapers
+  license: cc-by-4.0
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.
+
+- id: bnp-historical-newspaper-photographs-peru-v0-2026
+  kind: dataset
+  title: BNP Historical Newspaper Photographs (Peru) — v0.2
+  year: 2026
+  authors: [makitty]
+  venue: Hugging Face Hub
+  summary: BNP Historical Newspaper Photographs (Peru) — v0.2 A curated dataset (v0.2, validated) of 384
+    public-domain photographs extracted from historical Peruvian illustrated periodicals (1917–1935) digitized
+    by the Biblioteca Nacional del Perú (BNP Digital), built as part of Disentangle Lab and inspired by
+    Daniel van Strien's biglam/europeana-newspaper-photographs. Interactive Explorer Space:…
+  tasks: [object-detection]
+  heritage_types: [printed-documents, photographs]
+  modalities: [image]
+  links:
+    data: https://huggingface.co/datasets/makitty/bnp-historical-newspaper-photos
+    website: https://huggingface.co/datasets/makitty/bnp-historical-newspaper-photos
+  license: apache-2.0
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.
+
+- id: minguo-historical-newspapers-atlas-1911-1949-2026
+  kind: dataset
+  title: Minguo Historical Newspapers & Atlas (1911-1949) · 百年前的今天
+  year: 2026
+  authors: [mengxyHF]
+  venue: Hugging Face Hub
+  summary: 'Minguo Historical Newspapers & Atlas (1911–1949) · 百年前的今天 Official Website & Live Reader:
+    https://bainian.today AI Index: https://bainian.today/llms.txt Open-Source Pipeline: mengxy/minguo-newspaper-archive
+    Last Export: 2026-12-24T16:41:00.051Z High-accuracy structured OCR text, extracted articles, and curated
+    historical maps / photographs from Republican-era Chinese newspapers (1911–1949),…'
+  tasks: [ocr-htr]
+  heritage_types: [printed-documents, photographs, maps]
+  modalities: [image, text]
+  links:
+    data: https://huggingface.co/datasets/mengxyHF/minguo-newspapers-bainian
+    website: https://huggingface.co/datasets/mengxyHF/minguo-newspapers-bainian
+  license: cc0-1.0
+  added: 2026-12-28
+  source: hugging-face
+  status: to_review
+  notes: Ajouté automatiquement depuis hugging-face. Résumé = début du résumé d'origine, à reformuler.
+    Vérifier le classement.
+
+- id: boundary-errors-differential-fdtd-simulations-physics-2026
+  kind: dataset
+  title: 'Boundary Errors in Differential FDTD Simulations: Physics-Based Prediction and Implications
+    for Machine Learning in Microwave Sensing'
+  year: 2026
+  authors: ['AlDelemy, Ahmad', 'Al Dulaimi, Ali', 'Ali, Nazar T.', 'Abd-Alhameed, Raed A.']
+  affiliation: University of Bradford
+  venue: Zenodo
+  summary: Small reflections from absorbing boundaries can produce large relative errors when two simulated
+    microwave signals are subtracted. This dataset provides the paired signals, interface fields and code
+    needed to study how those errors arise, how to predict them and when they affect fracture detection.
+  tasks: [restoration]
+  heritage_types: [manuscripts]
+  modalities: [text]
+  links:
+    doi: 10.5281/zenodo.25700737
+    data: https://zenodo.org/records/25700737
+  license: cc-by-4.0
+  added: 2026-12-28
+  source: zenodo
+  status: to_review
+  notes: Ajouté automatiquement depuis zenodo (aussi trouvé via zenodo). Résumé = début du résumé d'origine,
+    à reformuler. Vérifier le classement.
+
+- id: datasets-spacsdi-reveals-cancer-developmental-progression-2026
+  kind: dataset
+  title: Datasets for SpaCSDI reveals cancer and developmental progression through cross slice deconvolution
+    in spatial transcriptomics
+  year: 2026
+  authors: ['Huang, Lin', 'Zhu, Fangfang', 'Xiong, Yi', 'Zhang, Lihua', 'Min, Wenwen']
+  affiliation: School of Information Science and Engineering, Yunnan University, Kunming 650500, China
+  venue: Zenodo
+  summary: This repository contains the processed spatial transcriptomics datasets and associated reference
+    data used in the study “SpaCSDI reveals cancer and developmental progression through cross slice deconvolution
+    in spatial transcriptomics”. The data collection comprises four human spatial transcriptomics datasets,
+    a simulated multi-slice benchmark and a mouse liver spatial transcriptomics dataset.
+  tasks: [restoration, dating-attribution]
+  heritage_types: [manuscripts, archives]
+  modalities: [text]
+  links:
+    doi: 10.5281/zenodo.25274603
+    data: https://zenodo.org/records/25274603
+  license: cc-by-4.0
+  added: 2026-12-28
+  source: zenodo
+  status: to_review
+  notes: Ajouté automatiquement depuis zenodo (aussi trouvé via zenodo). Résumé = début du résumé d'origine,
+    à reformuler. Vérifier le classement.
